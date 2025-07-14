@@ -1,0 +1,220 @@
+(footprint "140CLH-0810"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Aluminum electrolytic capacitors SMD (Chip)\n\nLong life base plate, High temperature 140 CLH\n\nhttp://www.bccomponents.com/")
+	(property "Reference" "REF**"
+		(at -5.38 2.74 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "c1f039b9-a4c7-4d20-bc0e-e1fce88a2063")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "140CLH-0810"
+		(at 0.635 3.175 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "00277cc0-f2fe-4519-ad0e-05e741f3fcd6")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "34845ea7-9c59-4898-81a9-4cc93b11243f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b5a9d2ae-9d4a-47b7-9ff9-7649273ee4b5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -4.85 -4.2)
+		(end 3.4 -4.2)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0d70cd65-e4f5-4677-b05d-3bcbe4f76d7d")
+	)
+	(fp_line
+		(start -4.85 -1.45)
+		(end -4.85 -4.2)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "47db987f-b48d-4f5b-9418-00fff4a2b1d4")
+	)
+	(fp_line
+		(start -4.85 4.2)
+		(end -4.85 1.45)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "82fb1a49-82b0-4f02-bebc-bdf9884e0e57")
+	)
+	(fp_line
+		(start 3.4 4.2)
+		(end -4.85 4.2)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "03123cf3-2be7-4ed7-b477-70982e8c6454")
+	)
+	(fp_line
+		(start 4.85 -2.75)
+		(end 3.4 -4.2)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d905077d-7300-46e6-8c08-14754f28c2c7")
+	)
+	(fp_line
+		(start 4.85 -2.75)
+		(end 4.85 -1.45)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "38f708c0-a3c2-47d0-b7e2-08ddd75526b8")
+	)
+	(fp_line
+		(start 4.85 1.45)
+		(end 4.85 2.75)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6a0245af-8756-4361-bb4e-d736ac0ffbaf")
+	)
+	(fp_line
+		(start 4.85 2.75)
+		(end 3.4 4.2)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2e929fd9-562a-477e-bc99-76ba4e915ba7")
+	)
+	(fp_arc
+		(start -3.65 -1.4)
+		(mid 0 -3.909284)
+		(end 3.65 -1.4)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "41664f65-85fe-45c6-9027-e660ab304aa4")
+	)
+	(fp_arc
+		(start 3.65 1.4)
+		(mid 0 3.909284)
+		(end -3.65 1.4)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "03ea2c20-3bf8-46a6-bbee-f85fcd7ab850")
+	)
+	(fp_line
+		(start -4.85 1.45)
+		(end -4.85 -1.45)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "12258e94-4027-4e66-81c6-5bf701633145")
+	)
+	(fp_line
+		(start 4.85 -1.45)
+		(end 4.85 1.45)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cf5451cc-2321-4288-90f8-844ed15bd5eb")
+	)
+	(fp_arc
+		(start -3.65 1.4)
+		(mid -3.909284 0)
+		(end -3.65 -1.4)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6495371d-8873-4aad-9e52-77e57e0c1a94")
+	)
+	(fp_arc
+		(start 3.65 -1.4)
+		(mid 3.909284 0)
+		(end 3.65 1.4)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "60367532-d785-4c0b-a0b7-006631ebaf02")
+	)
+	(pad "+" smd rect
+		(at 3.25 0)
+		(size 3.5 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.0508)
+		(solder_paste_margin -0.125)
+		(thermal_bridge_angle 0)
+		(uuid "256c37f0-e344-4828-93c2-fa7e93ee9429")
+	)
+	(pad "-" smd rect
+		(at -3.25 0)
+		(size 3.5 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.0508)
+		(solder_paste_margin -0.125)
+		(thermal_bridge_angle 0)
+		(uuid "6288f874-9f82-49b2-a17a-fe528ac99dd0")
+	)
+	(embedded_fonts no)
+)
