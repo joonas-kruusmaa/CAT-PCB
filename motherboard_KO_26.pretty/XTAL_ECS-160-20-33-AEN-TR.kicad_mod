@@ -7,7 +7,7 @@
 		(at -2.054218 -1.8037 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "1bcd5ecc-d241-40ed-8851-d671c8f5bd54")
+		(uuid "480ef71a-41ac-484b-95ef-64e5ef72acd5")
 		(effects
 			(font
 				(size 0.561985 0.561985)
@@ -20,7 +20,7 @@
 		(at -2.0526 2.40305 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "ec6cc356-1b22-40a8-848b-56f35f319b67")
+		(uuid "cf6b3a43-3ffc-4bab-ace0-0802de924a2a")
 		(effects
 			(font
 				(size 0.561541 0.561541)
@@ -33,7 +33,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9ebcba24-e70b-4d0f-9b6c-3f9d06ae553b")
+		(uuid "6efdf5d8-97ce-4ba9-a3af-27f6268db609")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -45,7 +45,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8cc4cd7b-1290-480b-be9f-b31f5deb9ebc")
+		(uuid "1de05814-333c-4246-a7f3-b96c602ff191")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -61,7 +61,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "165ec82e-0fee-4934-b574-43893ee591d3")
+		(uuid "84edfead-711d-4dfe-aa88-19078cb3f515")
 	)
 	(fp_line
 		(start 0.27 -1.25)
@@ -71,7 +71,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "af0179fc-cacc-438b-bba3-2fe602153462")
+		(uuid "17cf1120-a7fd-4c5a-a81a-fe1898aa3306")
 	)
 	(fp_circle
 		(center -2.35 0.97)
@@ -82,7 +82,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "61dec9e3-e860-4476-b71d-fee7cd520fb9")
+		(uuid "5aaac965-edba-4083-81f1-66065d39d382")
 	)
 	(fp_line
 		(start -2.05 -1.7)
@@ -92,7 +92,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "a54e6b9c-6d75-47a5-9750-afb7ba097c82")
+		(uuid "d9c3f4cf-4d6c-4d49-8c9c-4603a8475c11")
 	)
 	(fp_line
 		(start -2.05 1.7)
@@ -102,7 +102,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "b531d0cb-3151-4285-9dc1-403ad7d3e387")
+		(uuid "2f0ea2b0-4f1a-4f0d-8770-2f0a0c992e25")
 	)
 	(fp_line
 		(start 2.05 -1.7)
@@ -112,7 +112,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "fa680139-f60a-4dbc-896b-35b447c5f13b")
+		(uuid "6b884ca7-1f53-45d3-b1a0-ddf11d46de09")
 	)
 	(fp_line
 		(start 2.05 1.7)
@@ -122,7 +122,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "bfd4cab7-8cd2-47ec-952d-a5f4539128e9")
+		(uuid "1e3bce32-f081-4c9a-94e8-9ce84025e740")
 	)
 	(fp_line
 		(start -1.6 -1.25)
@@ -132,7 +132,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "28d73806-1d0f-45c0-8d60-94d929c8dccc")
+		(uuid "0b869793-53c8-4c3a-8adb-c7012abf769c")
 	)
 	(fp_line
 		(start -1.6 1.25)
@@ -142,7 +142,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "c58ea468-56ec-4609-862f-6459eac97601")
+		(uuid "fdc3f3e8-3102-45a8-96f2-059161084cc1")
 	)
 	(fp_line
 		(start 1.6 -1.25)
@@ -152,7 +152,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "34f19d42-30fc-45e3-931e-84e013cedfb7")
+		(uuid "424eb799-cb26-4cbe-9b21-f326fc1309e7")
 	)
 	(fp_line
 		(start 1.6 1.25)
@@ -162,7 +162,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "ebe248a7-3782-451c-8cb6-d9cdad1feb7d")
+		(uuid "29bbe8e1-c849-4cc7-8df2-2bf9eeeb5ad7")
 	)
 	(fp_circle
 		(center -2.35 0.97)
@@ -173,7 +173,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "a416d425-1618-4be2-bd4d-52b37d5decbe")
+		(uuid "efa678d1-8843-487e-8334-42d360e4b4c8")
 	)
 	(pad "1" smd rect
 		(at -1.15 0.9)
@@ -182,7 +182,7 @@
 		(solder_mask_margin 0.0508)
 		(solder_paste_margin -0.055)
 		(thermal_bridge_angle 0)
-		(uuid "953a6deb-246f-4c6a-954a-781fd0481416")
+		(uuid "47c19518-dae0-49f3-a2e5-43404ac24538")
 	)
 	(pad "2" smd rect
 		(at 1.15 0.9)
@@ -191,7 +191,7 @@
 		(solder_mask_margin 0.0508)
 		(solder_paste_margin -0.055)
 		(thermal_bridge_angle 0)
-		(uuid "877863c7-93fe-4efc-93a7-b29c785a720e")
+		(uuid "31478c89-9aae-40b8-a92c-42abe73af958")
 	)
 	(pad "3" smd rect
 		(at 1.15 -0.9)
@@ -200,7 +200,7 @@
 		(solder_mask_margin 0.0508)
 		(solder_paste_margin -0.055)
 		(thermal_bridge_angle 0)
-		(uuid "0353db71-4151-445b-91a2-8da5af013d12")
+		(uuid "2157d3b9-1b7b-4da0-8e6a-03b7042ae9cb")
 	)
 	(pad "4" smd rect
 		(at -1.15 -0.9)
@@ -209,7 +209,7 @@
 		(solder_mask_margin 0.0508)
 		(solder_paste_margin -0.055)
 		(thermal_bridge_angle 0)
-		(uuid "cbbbb22b-3604-4f69-ace6-297d9d6374de")
+		(uuid "11c6f547-cf3e-4eb6-8f32-34afdcd39cac")
 	)
 	(embedded_fonts no)
 )

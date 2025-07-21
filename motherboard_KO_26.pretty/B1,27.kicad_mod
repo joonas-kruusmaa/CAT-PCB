@@ -8,7 +8,7 @@
 		(at -0.635 -1.016 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "a539b11e-69f9-455d-9a52-59f322505420")
+		(uuid "e52923f6-e877-43c5-863e-8e498d45ba95")
 		(effects
 			(font
 				(size 1.143 1.143)
@@ -21,7 +21,7 @@
 		(at -0.635 0.762 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "0233c490-a701-432b-9bcc-ae81481cc9c1")
+		(uuid "438336d0-0035-4602-81fb-e6a2f4c25e7d")
 		(effects
 			(font
 				(size 0.023368 0.023368)
@@ -34,7 +34,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2bd2f083-16e8-4c2d-9522-eab4ebcb10da")
+		(uuid "5b108d9b-5e9c-468e-b254-12023ed587ab")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -46,7 +46,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8a31055d-42f1-4815-bbba-0f85845a6bb0")
+		(uuid "83223bcc-b9f8-4b80-9d98-5ffd89fdbe9a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -62,7 +62,7 @@
 		(solder_mask_margin 0.0508)
 		(solder_paste_margin -0.0635)
 		(thermal_bridge_angle 0)
-		(uuid "5b649d3f-33a2-42d0-ab08-7ef56313cc26")
+		(uuid "eeab598e-be06-4e9c-b065-885f4e0703c0")
 	)
 	(embedded_fonts no)
 )

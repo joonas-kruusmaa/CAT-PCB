@@ -8,7 +8,7 @@
 		(at -1.27 1.27 90)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "7b50f2ea-776e-4221-a5a9-b407d5657a46")
+		(uuid "b12480ae-a061-43f1-99e2-5603d6eba36d")
 		(effects
 			(font
 				(size 1.1684 1.1684)
@@ -21,7 +21,7 @@
 		(at 2.54 1.27 90)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "7f5dda8b-98d1-4e1f-ad62-71646a7105d2")
+		(uuid "2c1b16d8-1114-45c7-92e5-2d0a208dfbe1")
 		(effects
 			(font
 				(size 1.1684 1.1684)
@@ -34,7 +34,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "944a2792-3a51-4e29-9c00-3bcaffa9060f")
+		(uuid "618c49a2-7030-4be3-b26d-8aeff954a47f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -46,7 +46,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "44ffa1c1-efd5-49d2-b8a3-f9c898b858e3")
+		(uuid "eca56bfb-44af-46ef-949e-4b1aee955e97")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -64,7 +64,7 @@
 		)
 		(fill yes)
 		(layer "F.SilkS")
-		(uuid "e5858953-3444-4955-97f5-72bb135a6e4f")
+		(uuid "16cf4598-f067-42ac-8992-09f549f7af6a")
 	)
 	(fp_line
 		(start -0.575 0.5)
@@ -74,7 +74,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "8f570287-8c16-47a7-9f71-9783d442cdcf")
+		(uuid "fee4347e-69d7-4c25-974d-4a6be7bf4454")
 	)
 	(fp_line
 		(start 0.575 -0.525)
@@ -84,7 +84,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "08d603a1-0fb9-4ce5-8acd-ebb324a93009")
+		(uuid "02d00689-f56f-43fb-8a16-db01c01ca50e")
 	)
 	(fp_arc
 		(start -0.35 0.925)
@@ -95,7 +95,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "3ad19245-b3d9-48f9-aff4-b02082f16fb2")
+		(uuid "48ed2056-310c-4648-81f6-346a8256743f")
 	)
 	(fp_arc
 		(start 0.35 -0.924998)
@@ -106,7 +106,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "ce484fce-695a-4435-a456-5916d5b741d5")
+		(uuid "103f756e-890f-44d9-ab9c-e05d88d43ae2")
 	)
 	(fp_circle
 		(center -0.45 -0.85)
@@ -117,7 +117,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "3a570906-cb67-407d-9b9a-b5fcd2fdda5c")
+		(uuid "98188e38-d804-4518-ab24-d19a7cc97d0f")
 	)
 	(fp_poly
 		(pts
@@ -129,7 +129,7 @@
 		)
 		(fill yes)
 		(layer "F.Fab")
-		(uuid "d00f9f13-811d-40ba-8773-48cbcbbe5190")
+		(uuid "c49da1a1-ee28-4b5a-8948-9b668fdb2cad")
 	)
 	(fp_poly
 		(pts
@@ -141,7 +141,7 @@
 		)
 		(fill yes)
 		(layer "F.Fab")
-		(uuid "cf8e7d6f-5143-4fbc-9e4d-63094a46c0f1")
+		(uuid "c0959178-5df0-4f7f-9b8c-ef2b97b911fb")
 	)
 	(fp_poly
 		(pts
@@ -153,7 +153,7 @@
 		)
 		(fill yes)
 		(layer "F.Fab")
-		(uuid "1d4238b7-c8e9-4600-933b-e60510b5d2b5")
+		(uuid "eb61c4e2-5a32-49c1-bd56-fef2a8a49dee")
 	)
 	(fp_poly
 		(pts
@@ -165,7 +165,7 @@
 		)
 		(fill yes)
 		(layer "F.Fab")
-		(uuid "02caca6e-44fc-4f17-a6ee-b2c63243c0be")
+		(uuid "1102d3e1-15c9-4bb4-8eef-809855af673d")
 	)
 	(fp_poly
 		(pts
@@ -177,7 +177,7 @@
 		)
 		(fill yes)
 		(layer "F.Fab")
-		(uuid "b9a4f9d7-b2b6-4490-9db8-3281d7ceb78b")
+		(uuid "f65ed4a4-0aca-47ad-bfab-1739a1fe52d1")
 	)
 	(fp_poly
 		(pts
@@ -189,7 +189,7 @@
 		)
 		(fill yes)
 		(layer "F.Fab")
-		(uuid "d7413991-6f4f-4bc7-ada4-487bd497c3d9")
+		(uuid "08902e38-1667-4ef9-a720-33f86b40377d")
 	)
 	(fp_poly
 		(pts
@@ -201,7 +201,7 @@
 		)
 		(fill yes)
 		(layer "F.Fab")
-		(uuid "df64c156-7195-467e-b0c4-dfc20861bf2b")
+		(uuid "dc3fb3df-f1b3-4da1-9acd-e3571af067fd")
 	)
 	(fp_poly
 		(pts
@@ -213,7 +213,7 @@
 		)
 		(fill yes)
 		(layer "F.Fab")
-		(uuid "e0625d0c-8111-48ba-aed8-927454efef28")
+		(uuid "3b715973-bd0b-4201-a91c-6caad13f9b93")
 	)
 	(fp_poly
 		(pts
@@ -225,7 +225,7 @@
 		)
 		(fill yes)
 		(layer "F.Fab")
-		(uuid "93b78b55-994b-432c-ad32-3fc64648560d")
+		(uuid "74975c1c-26fe-46e7-a09f-2351d5a0fa87")
 	)
 	(fp_poly
 		(pts
@@ -237,7 +237,7 @@
 		)
 		(fill yes)
 		(layer "F.Fab")
-		(uuid "1bd39908-ec77-4f38-a1cb-1417236d55dc")
+		(uuid "ab09f22f-3fd7-457d-8d8c-072df7738438")
 	)
 	(fp_poly
 		(pts
@@ -249,7 +249,7 @@
 		)
 		(fill yes)
 		(layer "F.Fab")
-		(uuid "4f022e3c-96df-4854-8656-591a970307c9")
+		(uuid "9eca102b-df6e-4e54-ace8-3b4f768a250b")
 	)
 	(pad "A" smd rect
 		(at 0 1.05)
@@ -258,7 +258,7 @@
 		(solder_mask_margin 0.0508)
 		(solder_paste_margin -0.06)
 		(thermal_bridge_angle 0)
-		(uuid "c31b1706-fd85-44a0-87bb-2bd3afdf0794")
+		(uuid "3e634b26-9710-45eb-80f9-39f832e9c443")
 	)
 	(pad "C" smd rect
 		(at 0 -1.05)
@@ -267,7 +267,18 @@
 		(solder_mask_margin 0.0508)
 		(solder_paste_margin -0.06)
 		(thermal_bridge_angle 0)
-		(uuid "22e3bcb2-40a5-4043-a677-8125e7864fe5")
+		(uuid "9253ed64-5e8f-4f3b-9e0f-23a6b9c51d8d")
 	)
 	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -90)
+		)
+	)
 )

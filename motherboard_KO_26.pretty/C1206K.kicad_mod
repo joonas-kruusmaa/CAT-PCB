@@ -8,7 +8,7 @@
 		(at -1.6 -1.1 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "7de4b239-9978-4202-a002-ad949e0b9306")
+		(uuid "5d3dafcb-1210-49c8-a3fb-b21ef9ea5b76")
 		(effects
 			(font
 				(size 0.93472 0.93472)
@@ -21,7 +21,7 @@
 		(at -1.6 2.1 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "cc7ec7e3-70c2-446c-8d4f-ecc02a27e6e3")
+		(uuid "127464c2-fbd1-41a0-8dd5-c24a1f391ea2")
 		(effects
 			(font
 				(size 0.93472 0.93472)
@@ -34,7 +34,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "aa19d5ee-f555-4c69-90b1-d998b8d128f4")
+		(uuid "9409dad1-0c8d-49ea-9d7f-7b72e520ad51")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -46,7 +46,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a162d246-e8b8-422c-96ae-6efe69b8997e")
+		(uuid "7b42ec06-aaad-49c1-9836-15d005452db8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -62,7 +62,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "740e9dcc-8f66-46ce-aca8-aceab4a76215")
+		(uuid "a2642cef-4230-49f5-9df1-f6c57421f39a")
 	)
 	(fp_line
 		(start 1.525 0.75)
@@ -72,7 +72,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "c87f12ae-e782-4635-acfa-c98330d0e703")
+		(uuid "2332f7ed-c07e-4c8f-85aa-ccccff145137")
 	)
 	(fp_poly
 		(pts
@@ -84,7 +84,7 @@
 		)
 		(fill yes)
 		(layer "F.Fab")
-		(uuid "85dfb208-a0cc-42a2-9171-2bdfcb0b71fd")
+		(uuid "3aacc069-8c33-4ace-9cf7-299f6a3a6c63")
 	)
 	(fp_poly
 		(pts
@@ -96,7 +96,7 @@
 		)
 		(fill yes)
 		(layer "F.Fab")
-		(uuid "46df1576-db8d-42db-a33c-d1f361d1fdca")
+		(uuid "351006be-e854-4414-8fd9-a7864a3e7edd")
 	)
 	(pad "1" smd rect
 		(at -1.5 0)
@@ -105,7 +105,7 @@
 		(solder_mask_margin 0.0508)
 		(solder_paste_margin -0.075)
 		(thermal_bridge_angle 0)
-		(uuid "def54bfe-f01b-4e5a-ade1-f5f4fa83b22a")
+		(uuid "bdcadf23-9c46-4c1a-8965-6619a4e94a86")
 	)
 	(pad "2" smd rect
 		(at 1.5 0)
@@ -114,7 +114,18 @@
 		(solder_mask_margin 0.0508)
 		(solder_paste_margin -0.075)
 		(thermal_bridge_angle 0)
-		(uuid "55790ccb-aa29-4109-a897-09c3715c0e07")
+		(uuid "ca7b9dd4-63bf-40dd-af5d-3ad344bb0fd7")
 	)
 	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

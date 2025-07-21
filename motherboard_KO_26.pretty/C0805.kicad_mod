@@ -8,7 +8,7 @@
 		(at -1.27 -1.27 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "a3713f3a-e210-44c3-826a-c45b0a9dbe59")
+		(uuid "1c849482-1bcd-4dc7-8bdc-74186325c86f")
 		(effects
 			(font
 				(size 1.1684 1.1684)
@@ -21,7 +21,7 @@
 		(at -1.27 2.54 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "3a4c56d8-c029-4f74-9d5a-7570c628870a")
+		(uuid "9282adf3-7691-4360-83d6-108b8ad07892")
 		(effects
 			(font
 				(size 1.1684 1.1684)
@@ -34,7 +34,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b8e7e3d7-29fb-4e19-bbaf-743dddce170f")
+		(uuid "db418191-1244-44fb-b92d-5c42e905465b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -46,7 +46,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "48d0375e-d81b-46ae-aa78-36ae745e5993")
+		(uuid "33a51593-69fc-4195-95a4-3521a755874e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -64,7 +64,7 @@
 		)
 		(fill yes)
 		(layer "F.Adhes")
-		(uuid "b0575d69-3c88-4121-bd30-0f234c94c775")
+		(uuid "23d94ff9-6f9a-49fb-a8d4-51ebd0186682")
 	)
 	(fp_line
 		(start -1.973 -0.983)
@@ -74,7 +74,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "f8718f71-44c8-43b3-b11b-0be58db44f86")
+		(uuid "f70b7db2-95f7-40e3-ad59-70dc38f7abc9")
 	)
 	(fp_line
 		(start -1.973 0.983)
@@ -84,7 +84,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "d3e13c49-b737-409f-9836-f5f43c9e7919")
+		(uuid "60321bf5-d6bc-4dd1-af6b-081cbee35f38")
 	)
 	(fp_line
 		(start 1.973 -0.983)
@@ -94,7 +94,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "d0255529-6b58-45cf-bd01-ffcb87bc1a78")
+		(uuid "b9e182a7-9452-45a2-b331-9a2533e8fff9")
 	)
 	(fp_line
 		(start 1.973 0.983)
@@ -104,7 +104,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "04d47d26-6108-4068-9621-4cef0bf5261b")
+		(uuid "d26148e9-0ee0-48e4-83d6-6b9beb51857e")
 	)
 	(fp_line
 		(start -0.381 -0.66)
@@ -114,7 +114,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "dec1b96d-2038-4b19-9a53-5384e157af7b")
+		(uuid "7a69ce1f-02ec-481b-aaca-59d759c52f66")
 	)
 	(fp_line
 		(start -0.356 0.66)
@@ -124,7 +124,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "325e8479-86bb-46ba-99bf-30de9ca1febc")
+		(uuid "3ad5219c-f4fa-4264-97b5-daf67423dacc")
 	)
 	(fp_poly
 		(pts
@@ -136,7 +136,7 @@
 		)
 		(fill yes)
 		(layer "F.Fab")
-		(uuid "2053a018-9599-4862-b4f3-f19119eb9325")
+		(uuid "844357b6-2295-4219-a0a2-ce13af66bdf3")
 	)
 	(fp_poly
 		(pts
@@ -148,7 +148,7 @@
 		)
 		(fill yes)
 		(layer "F.Fab")
-		(uuid "c320bcd2-80bf-45b1-b54c-c284218b77d7")
+		(uuid "8340a95d-e340-4d68-a67f-fa9f7427ce4c")
 	)
 	(pad "1" smd rect
 		(at -0.95 0)
@@ -157,7 +157,7 @@
 		(solder_mask_margin 0.0508)
 		(solder_paste_margin -0.065)
 		(thermal_bridge_angle 0)
-		(uuid "072dddac-7f9b-4a82-8ff8-9ace96f086e8")
+		(uuid "7ce2b1c6-3e30-4568-a2ab-da506f2096cc")
 	)
 	(pad "2" smd rect
 		(at 0.95 0)
@@ -166,7 +166,18 @@
 		(solder_mask_margin 0.0508)
 		(solder_paste_margin -0.065)
 		(thermal_bridge_angle 0)
-		(uuid "372d12fc-4767-4558-9c69-ea117cb9fbc7")
+		(uuid "f40fc6e8-372a-4913-80bb-2e0c5b396b30")
 	)
 	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
