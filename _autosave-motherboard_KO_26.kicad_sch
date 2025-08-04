@@ -5,6 +5,264 @@
 	(uuid "5aeb3241-66b6-4806-a87e-3bc33d082025")
 	(paper "User" 1369.21 729.132)
 	(lib_symbols
+		(symbol "Connector_Generic:Conn_02x03_Odd_Even"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 1.27 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_02x03_Odd_Even"
+				(at 1.27 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_2x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_02x03_Odd_Even_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 3.81 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 2.667)
+					(end 2.54 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 0.127)
+					(end 2.54 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -2.413)
+					(end 2.54 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Mechanical:MountingHole"
 			(pin_names
 				(offset 1.016)
@@ -1531,226 +1789,6 @@
 						(effects
 							(font
 								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "motherboard_KO_26-eagle-import:53?-05398"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "X"
-				(at 2.54 -0.762 0)
-				(effects
-					(font
-						(size 1.524 1.2954)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" ""
-				(at -0.762 1.397 0)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Footprint" "motherboard_KO_26:53398-05"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "CONNECTOR\n\nwire to board 1.25 mm (.049 inch) pitch header"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "53?-05398_1_0"
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 0 0)
-					)
-					(stroke
-						(width 0.6096)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -2.54 0 0)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(symbol "53?-05398_2_0"
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 0 0)
-					)
-					(stroke
-						(width 0.6096)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -2.54 0 0)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(symbol "53?-05398_3_0"
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 0 0)
-					)
-					(stroke
-						(width 0.6096)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -2.54 0 0)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(symbol "53?-05398_4_0"
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 0 0)
-					)
-					(stroke
-						(width 0.6096)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -2.54 0 0)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(symbol "53?-05398_5_0"
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 0 0)
-					)
-					(stroke
-						(width 0.6096)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -2.54 0 0)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 0 0)
 							)
 						)
 					)
@@ -24593,12 +24631,6 @@
 		(uuid "04169801-52fc-4a16-8bed-31f350e109b4")
 	)
 	(junction
-		(at 556.26 163.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0697eac5-f335-4317-a597-b9f28826943a")
-	)
-	(junction
 		(at 433.07 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -24699,12 +24731,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2e4c5cff-ee21-4f6e-ac30-f2dcda39ea23")
-	)
-	(junction
-		(at 558.8 168.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2fe23df7-f8ff-4b0f-a22d-5efd46d0beda")
 	)
 	(junction
 		(at 483.87 336.55)
@@ -25157,18 +25183,6 @@
 		(uuid "cd7d9bac-8a37-4987-8003-170823990f36")
 	)
 	(junction
-		(at 553.72 229.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d0aa90e1-e97e-48cd-b125-5ad65cfceeef")
-	)
-	(junction
-		(at 561.34 171.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d1e7802d-f6ab-412e-8280-3e0c5cc40fbb")
-	)
-	(junction
 		(at 53.34 586.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -25585,16 +25599,6 @@
 			(type solid)
 		)
 		(uuid "07326a8d-246b-4b05-b0c8-689b3d33e687")
-	)
-	(wire
-		(pts
-			(xy 563.88 168.91) (xy 558.8 168.91)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "07761fdc-3e56-4361-82f2-8855e59e6da7")
 	)
 	(wire
 		(pts
@@ -26158,16 +26162,6 @@
 	)
 	(wire
 		(pts
-			(xy 561.34 171.45) (xy 561.34 240.03)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "1c3b756b-7eb6-4f38-8ebc-a0b4b8df0d6a")
-	)
-	(wire
-		(pts
 			(xy 392.43 76.2) (xy 392.43 81.28)
 		)
 		(stroke
@@ -26705,16 +26699,6 @@
 			(type default)
 		)
 		(uuid "3209d7b6-78b0-4a88-8936-24b7b5f29a66")
-	)
-	(wire
-		(pts
-			(xy 558.8 168.91) (xy 558.8 237.49)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "32300bff-33c9-4567-95ca-c0d8238c6d36")
 	)
 	(wire
 		(pts
@@ -27306,16 +27290,6 @@
 		)
 		(uuid "4d134e64-8a43-4045-b933-65be71b6d8ec")
 	)
-	(wire
-		(pts
-			(xy 563.88 171.45) (xy 561.34 171.45)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "4d207063-43c5-4002-9239-4f4bfd98171e")
-	)
 	(polyline
 		(pts
 			(xy 637.54 309.88) (xy 739.14 309.88)
@@ -27365,16 +27339,6 @@
 			(type solid)
 		)
 		(uuid "4e51f186-fbdf-4e1d-92ce-b31cdccce66b")
-	)
-	(wire
-		(pts
-			(xy 563.88 240.03) (xy 561.34 240.03)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "4e59f130-9f21-48e2-811b-a9a47bc60f74")
 	)
 	(wire
 		(pts
@@ -27748,16 +27712,6 @@
 	)
 	(wire
 		(pts
-			(xy 563.88 229.87) (xy 553.72 229.87)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "5dd94a1e-d40c-488c-b514-1db934f8db27")
-	)
-	(wire
-		(pts
 			(xy 124.46 76.2) (xy 109.22 76.2)
 		)
 		(stroke
@@ -28065,16 +28019,6 @@
 			(type solid)
 		)
 		(uuid "681db91e-efc2-4b70-a059-af374eb7116c")
-	)
-	(wire
-		(pts
-			(xy 563.88 163.83) (xy 556.26 163.83)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "68607afa-4092-43f3-ab3b-ca83045df5b3")
 	)
 	(wire
 		(pts
@@ -28568,16 +28512,6 @@
 	)
 	(wire
 		(pts
-			(xy 546.1 138.43) (xy 561.34 138.43)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "7c667dfe-4627-4f5c-b03e-d4fcc477b302")
-	)
-	(wire
-		(pts
 			(xy 289.56 467.36) (xy 289.56 485.14)
 		)
 		(stroke
@@ -29028,16 +28962,6 @@
 	)
 	(wire
 		(pts
-			(xy 563.88 234.95) (xy 548.64 234.95)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "8bd935dc-6cad-48e8-b962-af22f5f4ba9b")
-	)
-	(wire
-		(pts
 			(xy 299.72 449.58) (xy 325.12 449.58)
 		)
 		(stroke
@@ -29128,26 +29052,6 @@
 	)
 	(wire
 		(pts
-			(xy 556.26 163.83) (xy 556.26 232.41)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "8fe9bf3a-9f04-4fb7-9e25-d8e1db80d73b")
-	)
-	(wire
-		(pts
-			(xy 553.72 161.29) (xy 553.72 229.87)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "9039e2b4-62f7-43cb-ad7b-56c84ea27946")
-	)
-	(wire
-		(pts
 			(xy 86.36 591.82) (xy 86.36 581.66)
 		)
 		(stroke
@@ -29165,16 +29069,6 @@
 			(type solid)
 		)
 		(uuid "91a2fdd8-0b4d-4ef0-8c4b-1152506dcecd")
-	)
-	(wire
-		(pts
-			(xy 563.88 161.29) (xy 553.72 161.29)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "91e608a9-cc92-4414-90b4-413366f6b84c")
 	)
 	(wire
 		(pts
@@ -29555,16 +29449,6 @@
 			(type solid)
 		)
 		(uuid "a0b39518-22c5-4aed-a6ef-27f01268b06f")
-	)
-	(wire
-		(pts
-			(xy 558.8 168.91) (xy 558.8 143.51)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "a0b6aed3-e4ee-47cb-81a4-3d6d21ee884d")
 	)
 	(wire
 		(pts
@@ -30368,16 +30252,6 @@
 	)
 	(wire
 		(pts
-			(xy 563.88 237.49) (xy 558.8 237.49)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "c12e6584-5cae-4e1e-9ec3-9ae65b2e17d4")
-	)
-	(wire
-		(pts
 			(xy 732.79 457.2) (xy 715.01 457.2)
 		)
 		(stroke
@@ -30628,16 +30502,6 @@
 	)
 	(wire
 		(pts
-			(xy 556.26 151.13) (xy 556.26 163.83)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "cc472a49-c4a3-4b9e-9605-2167cb3468c2")
-	)
-	(wire
-		(pts
 			(xy 86.36 424.18) (xy 86.36 414.02)
 		)
 		(stroke
@@ -30715,16 +30579,6 @@
 			(type solid)
 		)
 		(uuid "d0631f70-6fb3-4a9f-9c56-d2d978934c3f")
-	)
-	(wire
-		(pts
-			(xy 546.1 143.51) (xy 558.8 143.51)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "d0bc4393-30bb-45dd-a52a-3bdfe9c7381e")
 	)
 	(polyline
 		(pts
@@ -31058,16 +30912,6 @@
 	)
 	(wire
 		(pts
-			(xy 563.88 232.41) (xy 556.26 232.41)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "dd36678f-4afc-4183-ad87-b469afa83855")
-	)
-	(wire
-		(pts
 			(xy 530.86 429.26) (xy 530.86 411.48)
 		)
 		(stroke
@@ -31155,16 +30999,6 @@
 			(type solid)
 		)
 		(uuid "ded41737-eefc-402d-aee3-e8e4c6feb29c")
-	)
-	(wire
-		(pts
-			(xy 561.34 171.45) (xy 561.34 138.43)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "df196a04-2277-450f-952d-73e3a940c4af")
 	)
 	(wire
 		(pts
@@ -31638,16 +31472,6 @@
 	)
 	(wire
 		(pts
-			(xy 563.88 166.37) (xy 548.64 166.37)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "f728a511-0564-4a27-8713-d11c8cf20eba")
-	)
-	(wire
-		(pts
 			(xy 71.12 38.1) (xy 83.82 38.1)
 		)
 		(stroke
@@ -31725,16 +31549,6 @@
 			(type default)
 		)
 		(uuid "fa078471-a04c-41e0-83b5-ed8ff5652616")
-	)
-	(wire
-		(pts
-			(xy 553.72 229.87) (xy 553.72 250.19)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "fa1a462f-a8aa-43cb-93b8-3047c3698116")
 	)
 	(wire
 		(pts
@@ -31965,6 +31779,16 @@
 			(justify left bottom)
 		)
 		(uuid "077d2d7f-3c96-4307-a687-785e69972fd5")
+	)
+	(label "SPI_MISO"
+		(at 547.37 154.94 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "08626baf-e303-496b-8f1a-021568b34227")
 	)
 	(label "LED_G"
 		(at 218.44 200.66 0)
@@ -32266,6 +32090,16 @@
 		)
 		(uuid "4194042f-1a49-4311-8bd4-9ad24311a422")
 	)
+	(label "+3V3"
+		(at 547.37 219.71 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "457ac997-4b09-4349-acf0-afe8f77f8f19")
+	)
 	(label "SPI_MISO"
 		(at 111.76 210.82 0)
 		(effects
@@ -32305,16 +32139,6 @@
 			(justify left bottom)
 		)
 		(uuid "4b217bb7-2313-4222-8ea9-7d10125ea4cc")
-	)
-	(label "SPI_SCK"
-		(at 546.1 143.51 0)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left bottom)
-		)
-		(uuid "4b2ddedc-4be0-43ac-b62c-c1c9a260dd29")
 	)
 	(label "+3V3"
 		(at 721.36 123.19 0)
@@ -32356,15 +32180,15 @@
 		)
 		(uuid "4e2f78cc-e506-4d96-a5d7-f6161d9455ff")
 	)
-	(label "SPI_MISO"
-		(at 546.1 138.43 0)
+	(label "CS4"
+		(at 547.37 152.4 0)
 		(effects
 			(font
 				(size 1.2446 1.2446)
 			)
 			(justify left bottom)
 		)
-		(uuid "4e4de69b-c21f-4221-8e09-d4ee56bb638f")
+		(uuid "4ed3e0b4-6601-45ad-9146-2b0f2285dc91")
 	)
 	(label "ADA_TX"
 		(at 160.02 209.55 180)
@@ -32546,16 +32370,6 @@
 		)
 		(uuid "67c84c42-ac11-41cc-ad4f-b51f18745e88")
 	)
-	(label "CS4"
-		(at 548.64 166.37 0)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left bottom)
-		)
-		(uuid "6d298b9d-391a-4ce5-ba6e-5e68d593872d")
-	)
 	(label "RPI_SDA"
 		(at 256.54 165.1 0)
 		(effects
@@ -32596,15 +32410,15 @@
 		)
 		(uuid "714bec5b-6242-4f99-807e-0d1d1eba4a23")
 	)
-	(label "+5V"
-		(at 563.88 163.83 0)
+	(label "SPI_SCK"
+		(at 534.67 154.94 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1.2446 1.2446)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "734fb3b0-2e7e-4d83-98b8-bd06addca3c1")
+		(uuid "7568d615-cc4a-4a1f-9d04-c26071df309c")
 	)
 	(label "RPI_3V3"
 		(at 328.93 101.6 0)
@@ -32856,6 +32670,16 @@
 		)
 		(uuid "97ecd13f-9c83-468f-a33f-b8989a51c9de")
 	)
+	(label "+3V3"
+		(at 515.62 149.86 180)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify right bottom)
+		)
+		(uuid "9806daec-e3ef-4b75-b5e6-c748ae83832a")
+	)
 	(label "VCC/2_L"
 		(at 193.04 419.1 0)
 		(effects
@@ -32895,16 +32719,6 @@
 			(justify left bottom)
 		)
 		(uuid "99e66e90-0547-4ec1-9418-6be90e364ca0")
-	)
-	(label "CS1"
-		(at 548.64 234.95 0)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left bottom)
-		)
-		(uuid "9c8f687a-46ae-48eb-9c5b-6925a38d8355")
 	)
 	(label "BT_CMD"
 		(at 721.36 138.43 0)
@@ -32985,16 +32799,6 @@
 			(justify left bottom)
 		)
 		(uuid "a1cd2cdb-7bb0-493e-855e-18b2296f66d0")
-	)
-	(label "+5V"
-		(at 515.62 149.86 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left bottom)
-		)
-		(uuid "a5f8d518-3158-4992-9602-2708aea7389a")
 	)
 	(label "VIN"
 		(at 496.57 63.5 180)
@@ -33175,6 +32979,26 @@
 			(justify right bottom)
 		)
 		(uuid "b126e915-1e69-4786-ae45-43623f45c55f")
+	)
+	(label "+3V3"
+		(at 534.67 222.25 180)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify right bottom)
+		)
+		(uuid "b24a0161-f7ee-494c-8514-9e6f364212fb")
+	)
+	(label "SPI_SCK"
+		(at 534.67 224.79 180)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify right bottom)
+		)
+		(uuid "b279501d-d4c0-4403-98f1-e0afb4dbc601")
 	)
 	(label "SPI_SCK"
 		(at 111.76 205.74 0)
@@ -33366,6 +33190,16 @@
 		)
 		(uuid "d2dffd2a-e9d9-411a-a425-b345ab1c7275")
 	)
+	(label "SPI_MISO"
+		(at 547.37 224.79 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "d602dac8-5374-4605-8562-2d6bb7b2ab71")
+	)
 	(label "MOTOR_VCC"
 		(at 518.16 574.04 0)
 		(effects
@@ -33446,6 +33280,16 @@
 		)
 		(uuid "e167fe4f-4114-443b-8677-e4abd3f487f5")
 	)
+	(label "CS1"
+		(at 547.37 222.25 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "e17fac9a-0bfd-4dd4-a08d-cc0bbc010a80")
+	)
 	(label "MOTOR1_A"
 		(at 91.44 27.94 0)
 		(effects
@@ -33455,6 +33299,16 @@
 			(justify left bottom)
 		)
 		(uuid "e1d8d7bf-28a6-4c1b-b596-f8ea8a4eaeb9")
+	)
+	(label "+3V3"
+		(at 547.37 149.86 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "e214ce3e-9493-4a9d-8dff-3bcf02830b9b")
 	)
 	(label "MOTOR_VCC"
 		(at 106.68 76.2 0)
@@ -33485,6 +33339,16 @@
 			(justify left bottom)
 		)
 		(uuid "e7769447-1512-465e-950e-dc1d18991658")
+	)
+	(label "+3V3"
+		(at 534.67 152.4 180)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify right bottom)
+		)
+		(uuid "e8d4fc29-bda1-4a23-89ba-a440f2adab59")
 	)
 	(label "RIGHTBEACON"
 		(at 320.04 629.92 180)
@@ -33625,72 +33489,6 @@
 			(justify left bottom)
 		)
 		(uuid "ff26cc1a-cb15-4b58-ab5b-8fafd444e0a5")
-	)
-	(symbol
-		(lib_id "motherboard_KO_26-eagle-import:VCC")
-		(at 556.26 148.59 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00db5911-ef0f-4b44-8bb4-4fd0b18ed656")
-		(property "Reference" "#U$3"
-			(at 556.26 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 553.72 151.13 90)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 556.26 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 556.26 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "SUPPLY SYMBOL"
-			(at 556.26 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d3240db5-833c-405e-b148-e38ecd7d1ed3")
-		)
-		(instances
-			(project ""
-				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "#U$3")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "motherboard_KO_26-eagle-import:TPB2,54")
@@ -35655,6 +35453,72 @@
 		)
 	)
 	(symbol
+		(lib_id "motherboard_KO_26-eagle-import:supply1_GND")
+		(at 534.67 147.32 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "18316d21-14c5-46db-a7e6-c14d3e61945f")
+		(property "Reference" "#GND04"
+			(at 534.67 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 537.21 144.78 0)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 534.67 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 534.67 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "SUPPLY SYMBOL"
+			(at 534.67 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a05d3068-f180-44a0-8a69-876538c9a158")
+		)
+		(instances
+			(project "_autosave-motherboard_KO_26"
+				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
+					(reference "#GND04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "motherboard_KO_26-eagle-import:TSR2-2450N")
 		(at 527.05 339.09 0)
 		(unit 1)
@@ -36275,7 +36139,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:SOT229P700X180-4N"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
 			(at 683.26 332.74 0)
 			(effects
 				(font
@@ -38041,6 +37905,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_02x03_Odd_Even")
+		(at 539.75 222.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3be545bb-d4e8-45bc-8e83-904349e2ab59")
+		(property "Reference" "J4"
+			(at 541.02 215.392 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x03_Odd_Even"
+			(at 541.528 229.362 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_IDC:IDC-Header_2x03_P2.54mm_Vertical"
+			(at 539.75 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 539.75 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 539.75 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "086162db-32bb-4440-90b1-db27d16397a1")
+		)
+		(pin "3"
+			(uuid "0e01564b-c14b-4483-a784-72b1cfd5e3ed")
+		)
+		(pin "6"
+			(uuid "74c3fcf7-fa42-44fa-a636-8b438a7ede72")
+		)
+		(pin "1"
+			(uuid "1047a79a-51fd-49c7-a2b0-fccfe50bdfd2")
+		)
+		(pin "5"
+			(uuid "208a5efa-9d4a-44ff-adc7-7bf58d98eaae")
+		)
+		(pin "4"
+			(uuid "dc57946f-ae64-40e9-98ad-035bad51d3ac")
+		)
+		(instances
+			(project "_autosave-motherboard_KO_26"
+				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "motherboard_KO_26-eagle-import:resistor_R-EU_M0805")
 		(at 728.98 234.95 90)
 		(unit 1)
@@ -39142,72 +39085,6 @@
 			(project ""
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
 					(reference "TD_OUT_R0")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "motherboard_KO_26-eagle-import:VCC")
-		(at 515.62 147.32 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "4ad2c66c-4f66-44ee-a2f8-8e22c9efedf8")
-		(property "Reference" "#U$13"
-			(at 515.62 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 513.08 149.86 90)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 515.62 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 515.62 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "SUPPLY SYMBOL"
-			(at 515.62 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c70121de-a4d0-41bf-8a5f-4c40e12d25e0")
-		)
-		(instances
-			(project ""
-				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "#U$13")
 					(unit 1)
 				)
 			)
@@ -41016,163 +40893,6 @@
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
 					(reference "IC1")
 					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "motherboard_KO_26-eagle-import:53?-05398")
-		(at 566.42 229.87 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "64bb8b8c-f280-4f9f-bb3c-1e903be4cb82")
-		(property "Reference" "X6"
-			(at 568.96 230.632 0)
-			(effects
-				(font
-					(size 1.524 1.2954)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "53?-05398"
-			(at 565.658 228.473 0)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "motherboard_KO_26:53398-05"
-			(at 566.42 229.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 566.42 229.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "CONNECTOR\n\nwire to board 1.25 mm (.049 inch) pitch header"
-			(at 566.42 229.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "bc23ef87-3e14-4f75-9e81-2f5c2b1f5b1d")
-		)
-		(pin "2"
-			(uuid "ba47155c-56cd-4694-9934-592e8d690d0d")
-		)
-		(pin "3"
-			(uuid "c31fc098-6c2e-44cb-a8b5-73afc4754d95")
-		)
-		(pin "4"
-			(uuid "8bd9f262-12ac-4718-9803-8c03715bd563")
-		)
-		(pin "5"
-			(uuid "63832f37-5411-4ef6-8f26-6ac5412ba818")
-		)
-		(instances
-			(project ""
-				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "X6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "motherboard_KO_26-eagle-import:53?-05398")
-		(at 566.42 171.45 0)
-		(unit 5)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "657f0d80-716f-4417-b8b3-5e9bb847d8b0")
-		(property "Reference" "X7"
-			(at 568.96 172.212 0)
-			(effects
-				(font
-					(size 1.524 1.2954)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "53?-05398"
-			(at 565.658 170.053 0)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "motherboard_KO_26:53398-05"
-			(at 566.42 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 566.42 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "CONNECTOR\n\nwire to board 1.25 mm (.049 inch) pitch header"
-			(at 566.42 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f111e436-59ab-434c-83d8-7859cfd5642f")
-		)
-		(pin "2"
-			(uuid "5da2d375-ece7-4577-be8d-0ce4dbc16f5f")
-		)
-		(pin "3"
-			(uuid "0d79f9b1-f610-4dfc-a31d-f5288e26eb53")
-		)
-		(pin "4"
-			(uuid "0127b3dd-a1f4-4141-8f11-081e37ae1b36")
-		)
-		(pin "5"
-			(uuid "d9c4a009-0045-4d66-8faf-f499cd8aaf5d")
-		)
-		(instances
-			(project ""
-				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "X7")
-					(unit 5)
 				)
 			)
 		)
@@ -43662,85 +43382,6 @@
 		)
 	)
 	(symbol
-		(lib_id "motherboard_KO_26-eagle-import:53?-05398")
-		(at 566.42 240.03 0)
-		(unit 5)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "7e443521-6e29-41c3-b3f5-ace9b76c52aa")
-		(property "Reference" "X6"
-			(at 568.96 240.792 0)
-			(effects
-				(font
-					(size 1.524 1.2954)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "53?-05398"
-			(at 565.658 238.633 0)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "motherboard_KO_26:53398-05"
-			(at 566.42 240.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 566.42 240.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "CONNECTOR\n\nwire to board 1.25 mm (.049 inch) pitch header"
-			(at 566.42 240.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "eb1641ed-7d40-4e77-aade-5f8290bc59ce")
-		)
-		(pin "2"
-			(uuid "d995c1c8-65d1-4472-b463-0ebdb20fea09")
-		)
-		(pin "3"
-			(uuid "d8cdb10e-0868-4b69-afed-815a8f49d496")
-		)
-		(pin "4"
-			(uuid "a0d43564-1c66-4027-9cc2-36050a9c85c2")
-		)
-		(pin "5"
-			(uuid "5d3578bf-ade3-453f-ab2f-b6d3b4e0cead")
-		)
-		(instances
-			(project ""
-				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "X6")
-					(unit 5)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "motherboard_KO_26-eagle-import:VCC")
 		(at 215.9 147.32 0)
 		(unit 1)
@@ -43934,85 +43575,6 @@
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
 					(reference "#GND45")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "motherboard_KO_26-eagle-import:53?-05398")
-		(at 566.42 232.41 0)
-		(unit 2)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8141c374-42d8-4872-bcd2-df956efc9bd7")
-		(property "Reference" "X6"
-			(at 568.96 233.172 0)
-			(effects
-				(font
-					(size 1.524 1.2954)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "53?-05398"
-			(at 565.658 231.013 0)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "motherboard_KO_26:53398-05"
-			(at 566.42 232.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 566.42 232.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "CONNECTOR\n\nwire to board 1.25 mm (.049 inch) pitch header"
-			(at 566.42 232.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d72e4081-3dbf-4ff7-9071-253e72f2688f")
-		)
-		(pin "2"
-			(uuid "776c9422-0562-4cc0-a6f1-07a9eb4ab0a5")
-		)
-		(pin "3"
-			(uuid "f9b005a6-8d93-474d-a7c1-de4db98ad74d")
-		)
-		(pin "4"
-			(uuid "01509020-da74-4f97-bfe2-b10ab7d38935")
-		)
-		(pin "5"
-			(uuid "59f1194e-08b2-4202-8470-8b8e574a0839")
-		)
-		(instances
-			(project ""
-				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "X6")
-					(unit 2)
 				)
 			)
 		)
@@ -45208,72 +44770,6 @@
 	)
 	(symbol
 		(lib_id "motherboard_KO_26-eagle-import:supply1_GND")
-		(at 553.72 252.73 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "904d62a0-dbc6-42fc-bd60-9216eb10b207")
-		(property "Reference" "#GND35"
-			(at 553.72 252.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 551.18 255.27 0)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 553.72 252.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 553.72 252.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "SUPPLY SYMBOL"
-			(at 553.72 252.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "397f84f8-d342-4dbb-b6bc-6a0134a86ffd")
-		)
-		(instances
-			(project ""
-				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "#GND35")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "motherboard_KO_26-eagle-import:supply1_GND")
 		(at 170.18 431.8 270)
 		(unit 1)
 		(exclude_from_sim no)
@@ -45751,6 +45247,72 @@
 	)
 	(symbol
 		(lib_id "motherboard_KO_26-eagle-import:supply1_GND")
+		(at 534.67 217.17 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "97b69f2e-5fb8-4071-bc9e-67b1c8a7edf9")
+		(property "Reference" "#GND06"
+			(at 534.67 217.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 537.21 214.63 0)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 534.67 217.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 534.67 217.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "SUPPLY SYMBOL"
+			(at 534.67 217.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "81ca6ccc-ec01-4a7a-978b-4f84a2e102bc")
+		)
+		(instances
+			(project "_autosave-motherboard_KO_26"
+				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
+					(reference "#GND06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "motherboard_KO_26-eagle-import:supply1_GND")
 		(at 411.48 579.12 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -46201,70 +45763,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 478.79 494.03 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9db4348e-5cd9-4699-bfc4-0d5a8c8530f7")
-		(property "Reference" "H6"
-			(at 481.33 492.7599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 481.33 495.2999 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 478.79 494.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 478.79 494.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 478.79 494.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(instances
-			(project "_autosave-motherboard_KO_26"
-				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "H6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "motherboard_KO_26-eagle-import:R-EU_R0805")
 		(at 365.76 533.4 0)
 		(mirror x)
@@ -46528,85 +46026,6 @@
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
 					(reference "#GND53")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "motherboard_KO_26-eagle-import:53?-05398")
-		(at 566.42 168.91 0)
-		(unit 4)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a10fc813-4875-4b94-9ab8-2d5924c86bfe")
-		(property "Reference" "X7"
-			(at 568.96 169.672 0)
-			(effects
-				(font
-					(size 1.524 1.2954)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "53?-05398"
-			(at 565.658 167.513 0)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "motherboard_KO_26:53398-05"
-			(at 566.42 168.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 566.42 168.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "CONNECTOR\n\nwire to board 1.25 mm (.049 inch) pitch header"
-			(at 566.42 168.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8ce99992-81fe-4176-a0c4-a7db6effdf6b")
-		)
-		(pin "2"
-			(uuid "a0e538e1-3481-4f98-88f8-2e9412ab50fa")
-		)
-		(pin "3"
-			(uuid "07595c0e-6499-4c9c-b0f7-ccc4c304c3be")
-		)
-		(pin "4"
-			(uuid "3bd88cf6-de5c-4838-9b25-fcc4e08b8ceb")
-		)
-		(pin "5"
-			(uuid "279029f9-3966-4ee7-aa5f-85077858bb10")
-		)
-		(instances
-			(project ""
-				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "X7")
-					(unit 4)
 				)
 			)
 		)
@@ -47798,7 +47217,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x09_P2.54mm_Horizontal"
 			(at 535.94 566.42 0)
 			(effects
 				(font
@@ -48687,85 +48106,6 @@
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
 					(reference "#U$28")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "motherboard_KO_26-eagle-import:53?-05398")
-		(at 566.42 166.37 0)
-		(unit 3)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "b56fed1c-dcc2-4295-be2e-3c3bd9158882")
-		(property "Reference" "X7"
-			(at 568.96 167.132 0)
-			(effects
-				(font
-					(size 1.524 1.2954)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "53?-05398"
-			(at 565.658 164.973 0)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "motherboard_KO_26:53398-05"
-			(at 566.42 166.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 566.42 166.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "CONNECTOR\n\nwire to board 1.25 mm (.049 inch) pitch header"
-			(at 566.42 166.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "ec67f1a1-3738-455a-a484-abe44deedd86")
-		)
-		(pin "2"
-			(uuid "75822594-c804-4990-99f4-7047e9cedb99")
-		)
-		(pin "3"
-			(uuid "80a41db7-e6fd-402d-ac35-b79fb8a987e3")
-		)
-		(pin "4"
-			(uuid "e289fd27-ed67-46e1-935c-7a8b00193253")
-		)
-		(pin "5"
-			(uuid "0bd465ef-1927-4a8c-8f6a-a586f82fa0e1")
-		)
-		(instances
-			(project ""
-				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "X7")
-					(unit 3)
 				)
 			)
 		)
@@ -50614,85 +49954,6 @@
 		)
 	)
 	(symbol
-		(lib_id "motherboard_KO_26-eagle-import:53?-05398")
-		(at 566.42 163.83 0)
-		(unit 2)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "cd2034b1-8977-4f3d-a3ef-41647dcfcf33")
-		(property "Reference" "X7"
-			(at 568.96 164.592 0)
-			(effects
-				(font
-					(size 1.524 1.2954)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "53?-05398"
-			(at 565.658 162.433 0)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "motherboard_KO_26:53398-05"
-			(at 566.42 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 566.42 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "CONNECTOR\n\nwire to board 1.25 mm (.049 inch) pitch header"
-			(at 566.42 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "fb2104a8-93bf-43b6-b952-c14f6cdd55e2")
-		)
-		(pin "2"
-			(uuid "e39936ba-31ff-42a2-9395-a068b836bf28")
-		)
-		(pin "3"
-			(uuid "634aa335-96b5-4dc8-a17f-05962072eaf9")
-		)
-		(pin "4"
-			(uuid "92e045c6-6449-419d-a34e-84b243fbdaf0")
-		)
-		(pin "5"
-			(uuid "c3197e66-6296-47b7-8a8e-ac63411f386d")
-		)
-		(instances
-			(project ""
-				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "X7")
-					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "motherboard_KO_26-eagle-import:BCR135")
 		(at 292.1 175.26 0)
 		(unit 1)
@@ -50759,84 +50020,6 @@
 			(project ""
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
 					(reference "T1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "motherboard_KO_26-eagle-import:53?-05398")
-		(at 566.42 161.29 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "ce248249-9e80-4948-9d01-ee8b6a3f4dc3")
-		(property "Reference" "X7"
-			(at 568.96 162.052 0)
-			(effects
-				(font
-					(size 1.524 1.2954)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "53?-05398"
-			(at 565.658 159.893 0)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "motherboard_KO_26:53398-05"
-			(at 566.42 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 566.42 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "CONNECTOR\n\nwire to board 1.25 mm (.049 inch) pitch header"
-			(at 566.42 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "121a7ddf-9455-4a1d-934b-ef622f24cb55")
-		)
-		(pin "2"
-			(uuid "de15a582-52ae-46a1-8352-b56d946c63ef")
-		)
-		(pin "3"
-			(uuid "478eb655-e717-46e8-a28b-fc2e54ebf694")
-		)
-		(pin "4"
-			(uuid "41c0bc61-5c83-4272-b21c-9c8dce7e7370")
-		)
-		(pin "5"
-			(uuid "f46b826a-0d2d-404e-b160-e43a50130bbd")
-		)
-		(instances
-			(project ""
-				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "X7")
 					(unit 1)
 				)
 			)
@@ -51102,85 +50285,6 @@
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
 					(reference "TD_OUT_L_AMP0")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "motherboard_KO_26-eagle-import:53?-05398")
-		(at 566.42 237.49 0)
-		(unit 4)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d1bfbe04-3b9a-4d65-9cfe-cbd51b7b585d")
-		(property "Reference" "X6"
-			(at 568.96 238.252 0)
-			(effects
-				(font
-					(size 1.524 1.2954)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "53?-05398"
-			(at 565.658 236.093 0)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "motherboard_KO_26:53398-05"
-			(at 566.42 237.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 566.42 237.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "CONNECTOR\n\nwire to board 1.25 mm (.049 inch) pitch header"
-			(at 566.42 237.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "fea89ade-e25e-42ca-a309-3f854ae75e66")
-		)
-		(pin "2"
-			(uuid "c49ea516-d1fd-4a89-b12a-6197fbd2a273")
-		)
-		(pin "3"
-			(uuid "f4c967af-a273-4c0a-8572-f0ee5b1275ef")
-		)
-		(pin "4"
-			(uuid "cec60178-613b-463a-b13e-8967a0205b04")
-		)
-		(pin "5"
-			(uuid "17253a50-85de-428f-a13f-7edb7c8e2fd3")
-		)
-		(instances
-			(project ""
-				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "X6")
-					(unit 4)
 				)
 			)
 		)
@@ -53300,6 +52404,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_02x03_Odd_Even")
+		(at 539.75 152.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f4a2f992-7041-49db-96bc-fbe2723a3e2b")
+		(property "Reference" "J3"
+			(at 540.766 146.812 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x03_Odd_Even"
+			(at 541.274 160.782 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_IDC:IDC-Header_2x03_P2.54mm_Vertical"
+			(at 539.75 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 539.75 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 539.75 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b87b2332-c437-4545-9e12-c7b4c2184e92")
+		)
+		(pin "3"
+			(uuid "6a4ed1bb-e527-40f2-bbb4-64ce29bd299c")
+		)
+		(pin "6"
+			(uuid "2b2a167e-de39-4908-a959-7427d7e8c065")
+		)
+		(pin "1"
+			(uuid "ccc9f9e7-9d00-4600-a78a-225e4c2caae0")
+		)
+		(pin "5"
+			(uuid "f1fed2a4-475f-4c63-8baf-da04f7aa03f8")
+		)
+		(pin "4"
+			(uuid "fb9c6be4-d0fe-49eb-89cc-b286ef0cf6bd")
+		)
+		(instances
+			(project ""
+				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "motherboard_KO_26-eagle-import:R-EU_R0805")
 		(at 86.36 596.9 90)
 		(mirror x)
@@ -53703,85 +52886,6 @@
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
 					(reference "#FLG01")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "motherboard_KO_26-eagle-import:53?-05398")
-		(at 566.42 234.95 0)
-		(unit 3)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "fd103e73-cb92-4d3d-94c4-ebf81caf9d0f")
-		(property "Reference" "X6"
-			(at 568.96 235.712 0)
-			(effects
-				(font
-					(size 1.524 1.2954)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "53?-05398"
-			(at 565.658 233.553 0)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "motherboard_KO_26:53398-05"
-			(at 566.42 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 566.42 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "CONNECTOR\n\nwire to board 1.25 mm (.049 inch) pitch header"
-			(at 566.42 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "20176033-3c13-40f6-8a8f-4e6788f503dd")
-		)
-		(pin "2"
-			(uuid "457cfd59-4c27-4411-aac7-5732ed848e1f")
-		)
-		(pin "3"
-			(uuid "b2ca5fd5-9b60-4b00-b449-01d896bb60a4")
-		)
-		(pin "4"
-			(uuid "53a43f8c-acb9-4cd6-ae6c-69469a0f4a09")
-		)
-		(pin "5"
-			(uuid "5da4e471-22b3-482e-b9ef-c8a130c29fef")
-		)
-		(instances
-			(project ""
-				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "X6")
-					(unit 3)
 				)
 			)
 		)
