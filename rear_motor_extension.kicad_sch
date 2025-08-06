@@ -2639,6 +2639,16 @@
 		(uuid "07c5467c-7a6b-4b51-919b-1676cee0631c")
 	)
 	(label "SPI_MISO"
+		(at 129.54 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e3f116d-ec5e-4ce7-adb7-96c11b298cd5")
+	)
+	(label "SPI_MISO"
 		(at 78.74 110.49 0)
 		(effects
 			(font
@@ -2647,6 +2657,16 @@
 			(justify left bottom)
 		)
 		(uuid "1cbe49eb-e9bc-443f-8ee1-25d038c8e142")
+	)
+	(label "SPI_SCK"
+		(at 129.54 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1f6d7f22-1d53-41f5-9c35-49fbac7cee61")
 	)
 	(label "MOTOR3_A"
 		(at 163.83 27.94 0)
@@ -2749,16 +2769,6 @@
 		(uuid "754378c7-6569-442f-981e-b7aa12b6d378")
 	)
 	(label "I2C_SDA_HV"
-		(at 129.54 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "75a80420-1c0e-472d-9746-c6dd6db0185e")
-	)
-	(label "SPI_SCK"
 		(at 129.54 123.19 0)
 		(effects
 			(font
@@ -2766,7 +2776,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "79f7008e-fb72-49c8-bd37-33ab60c5e8f5")
+		(uuid "828aa57a-8c2e-4a07-8d63-dbaf60d01242")
 	)
 	(label "I2C_SDA_HV"
 		(at 36.83 38.1 180)
@@ -2818,16 +2828,6 @@
 		)
 		(uuid "aa6dae62-7b9a-454d-b74f-be6ae6705718")
 	)
-	(label "SPI_MISO"
-		(at 129.54 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ad9d67f4-a16c-4165-81ae-0573413568df")
-	)
 	(label "MOTOR_VCC"
 		(at 120.65 25.4 180)
 		(effects
@@ -2847,6 +2847,16 @@
 			(justify left bottom)
 		)
 		(uuid "b59d0648-bddf-485b-9737-61f294b94fcc")
+	)
+	(label "I2C_SCL_HV"
+		(at 129.54 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c30e24e6-c60d-4450-8901-b6d3ad817278")
 	)
 	(label "SPI_SCK"
 		(at 66.04 130.81 180)
@@ -2887,16 +2897,6 @@
 			(justify left bottom)
 		)
 		(uuid "de95cb30-c1ba-4071-9b41-bda8bc81cea1")
-	)
-	(label "I2C_SCL_HV"
-		(at 129.54 115.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e5e68e7e-0b9f-4f1b-8911-15be2fccc1e5")
 	)
 	(label "MOTOR3_A"
 		(at 194.31 54.61 0)
