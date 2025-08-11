@@ -346,142 +346,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_SPST"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "SW"
-				(at 0 3.175 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SW_SPST"
-				(at 0 -2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Single Pole Single Throw (SPST) switch"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "switch lever"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "SW_SPST_0_0"
-				(circle
-					(center -2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 0.254) (xy 1.524 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SW_SPST_1_1"
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Transistor_FET:BSS123"
 			(pin_names
 				(offset 0)
@@ -24619,12 +24483,6 @@
 		(uuid "0278f621-d98a-4955-af22-b62d8a5478d0")
 	)
 	(junction
-		(at 505.46 370.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "040bd1d1-6e7f-4acf-b042-da0e88b248f4")
-	)
-	(junction
 		(at 86.36 581.66)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -26249,16 +26107,6 @@
 			(type default)
 		)
 		(uuid "23557743-3ed9-42e5-96ae-a1c8cf8a0ad1")
-	)
-	(wire
-		(pts
-			(xy 483.87 370.84) (xy 483.87 369.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2399f874-cc52-4474-89b1-e9bbd61d0486")
 	)
 	(wire
 		(pts
@@ -29072,6 +28920,16 @@
 	)
 	(wire
 		(pts
+			(xy 483.87 368.3) (xy 488.95 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92b66c6c-0785-4bdb-b6bc-8717f848d925")
+	)
+	(wire
+		(pts
 			(xy 309.88 472.44) (xy 294.64 472.44)
 		)
 		(stroke
@@ -30170,6 +30028,16 @@
 		)
 		(uuid "be315cb8-5d1b-4d05-9569-f3393cabe82b")
 	)
+	(wire
+		(pts
+			(xy 483.87 359.41) (xy 483.87 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be48aa5e-153e-4181-a754-146d416c74cd")
+	)
 	(polyline
 		(pts
 			(xy 612.14 309.88) (xy 469.9 309.88)
@@ -30239,16 +30107,6 @@
 			(type solid)
 		)
 		(uuid "c070114b-2320-4cb5-b05b-99d278969019")
-	)
-	(wire
-		(pts
-			(xy 483.87 370.84) (xy 505.46 370.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c07b9625-f98a-4a56-b7fa-0acbc3209d3e")
 	)
 	(wire
 		(pts
@@ -31820,6 +31678,16 @@
 		)
 		(uuid "0c16f039-9fe4-4981-8b4a-7d48bbb6f77a")
 	)
+	(label "REED_SWITCH"
+		(at 488.95 368.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0cbe018d-1056-424b-923e-ca18ad32fbf5")
+	)
 	(label "GND"
 		(at 111.76 234.95 0)
 		(effects
@@ -33129,6 +32997,16 @@
 			(justify left bottom)
 		)
 		(uuid "ca1a6c27-b867-4d84-91cc-d3ad292db60f")
+	)
+	(label "REED_SWITCH"
+		(at 518.16 556.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ca5998b2-2bda-45c1-acef-c12be61574ff")
 	)
 	(label "MOTOR1_B"
 		(at 246.38 99.06 0)
@@ -38120,7 +37998,7 @@
 	)
 	(symbol
 		(lib_id "motherboard_KO_26-eagle-import:R-EU_M0805")
-		(at 483.87 364.49 270)
+		(at 483.87 354.33 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -38128,7 +38006,7 @@
 		(dnp no)
 		(uuid "3e7529ee-2292-4b00-a05d-97defc426986")
 		(property "Reference" "R2"
-			(at 485.902 365.2774 90)
+			(at 481.838 353.5426 90)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -38137,7 +38015,7 @@
 			)
 		)
 		(property "Value" "100R"
-			(at 485.648 368.046 90)
+			(at 482.092 350.774 90)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -38146,7 +38024,7 @@
 			)
 		)
 		(property "Footprint" "motherboard_KO_26:M0805"
-			(at 483.87 364.49 0)
+			(at 483.87 354.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38155,7 +38033,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 483.87 364.49 0)
+			(at 483.87 354.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38164,7 +38042,7 @@
 			)
 		)
 		(property "Description" "RESISTOR, European symbol"
-			(at 483.87 364.49 0)
+			(at 483.87 354.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42750,76 +42628,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_SPST")
-		(at 483.87 354.33 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "779da99f-f2dc-4178-bf57-85a31c1199a8")
-		(property "Reference" "SW1"
-			(at 485.14 353.0599 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SW_SPST"
-			(at 485.14 355.5999 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "motherboard_KO_26:53398-0210"
-			(at 483.87 354.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 483.87 354.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Single Pole Single Throw (SPST) switch"
-			(at 483.87 354.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8711b42d-a192-4bd5-a092-59c23e1e3679")
-		)
-		(pin "2"
-			(uuid "3bf8c2db-d855-40e6-9e9e-96a2690ca6f7")
-		)
-		(instances
-			(project ""
-				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "SW1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "motherboard_KO_26-eagle-import:R-EU_R0805")
 		(at 284.48 642.62 90)
 		(unit 1)
@@ -43933,72 +43741,6 @@
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
 					(reference "IC9")
 					(unit 3)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "motherboard_KO_26-eagle-import:VCC")
-		(at 518.16 553.72 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "865921ad-2f77-4059-adfc-ccdb51ac5529")
-		(property "Reference" "#U$05"
-			(at 518.16 553.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 512.318 553.466 0)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 518.16 553.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 518.16 553.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "SUPPLY SYMBOL"
-			(at 518.16 553.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "969e4fc4-cbf7-4b49-8f24-7c8ebbcb1f80")
-		)
-		(instances
-			(project "_autosave-motherboard_KO_26"
-				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "#U$05")
-					(unit 1)
 				)
 			)
 		)
