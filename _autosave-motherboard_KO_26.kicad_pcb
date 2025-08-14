@@ -257,7 +257,7 @@
 		(at 175.0831 78.1996 180)
 		(descr "RESISTOR")
 		(property "Reference" "R42"
-			(at -0.635 -1.27 0)
+			(at -5.7169 0.5996 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "9b860e0b-ebe0-4acb-88ca-65f73eee0acb")
@@ -521,7 +521,7 @@
 		(at 210.1 137.4 90)
 		(descr "CAPACITOR")
 		(property "Reference" "C49"
-			(at -0.635 -0.635 90)
+			(at -3.4 -1.1 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "806b26a7-12ec-42fc-b497-24742e544ec1")
@@ -712,7 +712,7 @@
 		(at 134.9386 70.5661 180)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R60"
-			(at -1.27 -1.27 0)
+			(at -4.0614 -1.2339 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "37cf7693-a475-458e-bfab-6763b0076906")
@@ -903,7 +903,7 @@
 		(at 162.1261 76.7536 180)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R62"
-			(at -1.27 -1.27 0)
+			(at -5.8739 0.5536 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "83f02608-9833-4bf3-809d-26285127d10d")
@@ -1094,7 +1094,7 @@
 		(at 182.7511 118.6286)
 		(descr "0R Jumper Variant A\n\nchip 0805")
 		(property "Reference" "RCVMIX0"
-			(at -0.762 -2.716 0)
+			(at -3.6511 4.4714 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "06809b1f-cf4f-4ebf-ad0a-93712b2b61c0")
@@ -1246,7 +1246,7 @@
 		(at 124.6 77 -90)
 		(descr "TEST PAD")
 		(property "Reference" "GND_3"
-			(at -1.27 -1.651 270)
+			(at 1.9 -1.1 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "bef6f6af-944d-4476-a5c4-0fa6abba1098")
@@ -1320,7 +1320,7 @@
 		(descr "module CMS SOT223 4 pins")
 		(tags "CMS SOT")
 		(property "Reference" "U4"
-			(at 0 -4.5 90)
+			(at 5.655 0.31 180)
 			(layer "F.SilkS")
 			(uuid "13f8d3d1-5b08-44e4-a382-d7a6dd7f1c09")
 			(effects
@@ -1552,7 +1552,7 @@
 			(net 10 "/+3V3")
 			(pinfunction "VOUT")
 			(pintype "power_out")
-			(uuid "d2599b1c-fadc-416e-88cf-68c54f0bcf66")
+			(uuid "2763497e-c624-4471-8abb-617bd4365bbc")
 		)
 		(pad "3" smd roundrect
 			(at -3.15 2.3 270)
@@ -1586,6 +1586,7 @@
 		(property "Reference" "H1"
 			(at 0 -4.15 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "e138104d-36a2-4a2c-8fe4-c91be9031ca3")
 			(effects
 				(font
@@ -1685,6 +1686,7 @@
 		(property "Reference" "H2"
 			(at 0 -4.15 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "d2847a5a-81bd-4eb6-b832-c9d420d7d91a")
 			(effects
 				(font
@@ -1781,7 +1783,7 @@
 		(at 157.6886 98.2536)
 		(descr "TEST PAD")
 		(property "Reference" "APL0"
-			(at -1.27 -1.651 0)
+			(at -1.6886 -1.2536 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "dcb3c9b9-8ddb-4b33-8cc0-62a64cafdb83")
@@ -1854,7 +1856,7 @@
 		(at 190.7511 105.0036 -90)
 		(descr "SOP65P640X120-8N")
 		(property "Reference" "IC10"
-			(at -3.4544 -2.54 90)
+			(at -0.0036 3.8511 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "e73b0220-d47e-469c-b94d-1ad70337d49b")
@@ -2059,7 +2061,7 @@
 		(at 193.3761 102.6286 90)
 		(descr "RESISTOR")
 		(property "Reference" "R63"
-			(at -0.635 -1.27 90)
+			(at 2.3286 -1.7761 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "b3e0b5fd-0c98-4f4f-b516-bff165e8dcfe")
@@ -2253,6 +2255,7 @@
 		(property "Reference" "H4"
 			(at 0 -3.15 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5b8aa5a5-2e86-4cb1-a00c-63317e56d51d")
 			(effects
 				(font
@@ -2349,7 +2352,7 @@
 		(at 146.7 118.1)
 		(descr "Solder jumper")
 		(property "Reference" "3V3JUMPER1"
-			(at -1.651 -1.143 0)
+			(at -5.5 3 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "cf51008e-b0a3-4d0c-ad47-2c666da248ad")
@@ -3714,7 +3717,7 @@
 		(at 120.7552 126.9668 -90)
 		(descr "ELECTROLYTIC CAPACITOR\n\ngrid 3.5 mm, diameter 10 mm")
 		(property "Reference" "C18"
-			(at 4.064 -3.429 90)
+			(at -0.5668 -1.4448 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "11ef1719-7bee-41fc-8910-e44e3f74a267")
@@ -3916,7 +3919,7 @@
 		(at 195.3761 121.2536 -90)
 		(descr "PIN HEADER")
 		(property "Reference" "JP14"
-			(at -2.6162 -1.8288 90)
+			(at 3.2464 -1.8288 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "7dac9d9c-2e12-403b-ad69-c747afcb0fe6")
@@ -4187,7 +4190,7 @@
 		(at 179.2511 101.1286 90)
 		(descr "PIN HEADER")
 		(property "Reference" "JP7"
-			(at -2.6162 -1.8288 90)
+			(at -0.5714 -5.1511 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "3b747ca0-ab8a-473b-af4c-0eadbf55cedd")
@@ -4457,7 +4460,7 @@
 		(uuid "3223364c-5c29-49b9-b9a2-5eaa054bb265")
 		(at 201.8761 108.0036)
 		(property "Reference" "J1"
-			(at -3.558991 -4.448731 0)
+			(at -0.9761 5.7964 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "25956b9f-710a-468a-8116-4d3ee0e8bf76")
@@ -4716,7 +4719,7 @@
 		(at 110.6368 125.7496 90)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R24"
-			(at -1.27 -1.27 90)
+			(at 1.9496 -1.8368 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "4d0bb8b2-f0b2-4ff9-855f-9f7b5b333cb6")
@@ -5171,7 +5174,7 @@
 		(at 206.5011 99.3786)
 		(descr "TEST PAD")
 		(property "Reference" "UNK5V_2"
-			(at -1.27 -1.651 0)
+			(at -3.5011 -1.4786 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "85981e5b-9406-423b-8424-e1b49d65d6e1")
@@ -5318,7 +5321,7 @@
 		(descr "Through hole IDC box header, 2x03, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0")
 		(tags "Through hole vertical IDC box header THT 2x03 2.54mm double row")
 		(property "Reference" "J3"
-			(at 1.27 -6.1 0)
+			(at -5.26 2.28 0)
 			(layer "F.SilkS")
 			(uuid "45e42bba-a304-48b1-a63d-47206792dd3b")
 			(effects
@@ -5766,7 +5769,7 @@
 		(descr "TO-252/DPAK SMD package, http://www.infineon.com/cms/en/product/packages/PG-TO252/PG-TO252-3-1/")
 		(tags "DPAK TO-252 DPAK-3 TO-252-3 SOT-428")
 		(property "Reference" "Q4"
-			(at 0 -4.5 0)
+			(at -1.732878 -4.7141 0)
 			(layer "F.SilkS")
 			(uuid "29845c09-f639-4852-ae4a-b15d06391a76")
 			(effects
@@ -6069,7 +6072,7 @@
 		(at 122.8852 134.3508 90)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R27"
-			(at -1.27 -1.27 90)
+			(at -0.7492 1.6148 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "6195f9c3-c2e7-4c3e-a92c-9bd8f358ac69")
@@ -6260,7 +6263,7 @@
 		(at 155 120)
 		(descr "Solder jumper")
 		(property "Reference" "RPISDA0"
-			(at -1.651 -1.143 180)
+			(at 4.5 1.5 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "ddef168c-8912-4a69-ac94-2fe12a2f970b")
@@ -6482,7 +6485,7 @@
 		(at 113.5252 135.5308)
 		(descr "ELECTROLYTIC CAPACITOR\n\ngrid 3.5 mm, diameter 10 mm")
 		(property "Reference" "C19"
-			(at 4.064 -3.429 0)
+			(at -2.4252 3.2692 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "593e40d3-d869-4fcf-bc3c-b9a6430eaa5d")
@@ -6684,7 +6687,7 @@
 		(at 157.5 76.5206)
 		(descr "TEST PAD")
 		(property "Reference" "BT_RST0"
-			(at -1.27 -1.651 0)
+			(at -3.7 -1.6206 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "e37c6bc4-2442-40b3-b268-587cb1fd2e4c")
@@ -6757,7 +6760,7 @@
 		(at 169.9386 140.0036)
 		(descr "CAPACITOR")
 		(property "Reference" "C48"
-			(at -1.27 -1.27 0)
+			(at -1.0922 2.6964 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "5b59257c-c08b-486a-b07e-b4026e672a3f")
@@ -6949,9 +6952,9 @@
 		(descr "Through hole IDC box header, 2x03, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0")
 		(tags "Through hole vertical IDC box header THT 2x03 2.54mm double row")
 		(property "Reference" "J4"
-			(at 1.27 -6.1 0)
+			(at -4.96 2.4 0)
 			(layer "F.SilkS")
-			(uuid "675304f5-5f70-4efd-b445-aa73ca19ce8b")
+			(uuid "c10c38eb-d1b2-482b-8237-8ced81b0cec8")
 			(effects
 				(font
 					(size 1 1)
@@ -6962,7 +6965,7 @@
 		(property "Value" "Conn_02x03_Odd_Even"
 			(at 1.27 11.18 0)
 			(layer "F.Fab")
-			(uuid "4dbdb840-e90b-4473-998a-0a71e1742d10")
+			(uuid "621cebe1-6c1a-4eb9-a84b-8441679edb8b")
 			(effects
 				(font
 					(size 1 1)
@@ -6974,7 +6977,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cdb4ac2e-09e7-42d8-9fe7-030563c1d906")
+			(uuid "c6d9b4c5-2cc4-42a4-b0e6-002914804459")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6986,7 +6989,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fa553a68-ebc5-4d0e-a0b6-732c8098244e")
+			(uuid "ef81a36c-2144-40ba-816d-b1151eb76b13")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7397,7 +7400,7 @@
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q1"
-			(at 0 -2.4 0)
+			(at 0 3.35 0)
 			(layer "F.SilkS")
 			(uuid "1b48230c-ad19-4fb6-af19-e78d0c19e6a9")
 			(effects
@@ -7729,7 +7732,7 @@
 		(at 210.0011 93.5036 90)
 		(descr "PIN HEADER")
 		(property "Reference" "JP13"
-			(at -2.6162 -1.8288 90)
+			(at -0.5964 1.9989 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "6471daec-d972-4f28-a591-4aa5afb19ab9")
@@ -8000,7 +8003,7 @@
 		(at 203.0011 67.6286 180)
 		(descr "CAPACITOR")
 		(property "Reference" "C57"
-			(at -0.635 -0.635 0)
+			(at 2.3011 0.7286 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "2a5c7f15-9d3f-44d8-bbd7-2c540e66fff1")
@@ -8524,7 +8527,7 @@
 		(at 109.5011 120.5036 180)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R58"
-			(at -1.27 -1.27 0)
+			(at -1.3989 2.6036 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "ab4291a5-3184-424c-89b3-67a8033ba5a0")
@@ -8715,7 +8718,7 @@
 		(at 210.0011 116.5036 -90)
 		(descr "PIN HEADER")
 		(property "Reference" "JP1"
-			(at -2.6162 -1.8288 90)
+			(at -0.9036 -5.2989 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "df442f00-1991-401e-878d-fffe08d26234")
@@ -8986,7 +8989,7 @@
 		(at 129 84.95 -90)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R29"
-			(at -1.27 -1.27 270)
+			(at 0.65 -1.1 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "498941bc-b192-4631-81b9-ad9a61cfe797")
@@ -9177,7 +9180,7 @@
 		(at 203.0011 142.3786)
 		(descr "CAPACITOR")
 		(property "Reference" "C54"
-			(at -0.635 -0.635 0)
+			(at 2.1989 0.8214 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "109d1e64-f766-4290-acdb-02a806e88787")
@@ -9368,7 +9371,7 @@
 		(at 153.3761 98.3786 180)
 		(descr "Small Outline Transistor; 3 leads, 2.9mm*2.4mm, reflow soldering\n\nINFINEON http://www.infineon.com/upload/Image/Packages/hlgf1014.gif\nINFINEON http://www.infineon.com/upload/Image/Packages/hlgf1015.gif")
 		(property "Reference" "T1"
-			(at -1.9 -1.9 0)
+			(at 2.1761 0.9786 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "5ac0dce4-ad85-48aa-be67-8dd7b64f07c3")
@@ -9551,7 +9554,7 @@
 		(at 126 85 90)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R28"
-			(at -1.27 -1.27 90)
+			(at -0.3 -4.6 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "459c5ced-5069-4bf2-bd73-777f7821b624")
@@ -9742,7 +9745,7 @@
 		(at 131.1261 71.0661)
 		(descr "TEST PAD")
 		(property "Reference" "BT_STATE0"
-			(at -1.27 -1.651 0)
+			(at -2.5261 -2.2661 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "c1eb94d9-e96c-4780-b7cb-2300dd9aa599")
@@ -9815,7 +9818,7 @@
 		(at 102.8272 136.2148 -90)
 		(descr "Ceramic Chip Capacitor KEMET 1206 reflow solder\n\nMetric Code Size 3216")
 		(property "Reference" "C13"
-			(at -1.6 -1.1 90)
+			(at 0.3852 1.902 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "de85de7b-10a4-4814-8ef9-3fb36dcfd5d9")
@@ -10226,7 +10229,7 @@
 		(at 118.2511 120.5036 90)
 		(descr "Hyper CHIPLED Hyper-Bright LED\n\nLB R99A\nSource: http://www.osram.convergy.de/ ... lb_r99a.pdf")
 		(property "Reference" "LED3"
-			(at -1.27 1.27 0)
+			(at 2.6036 2.2489 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "6301e768-6af8-4ef4-a816-d11b99ab291c")
@@ -10401,7 +10404,7 @@
 		(at 113.2511 120.5036 -90)
 		(descr "Hyper CHIPLED Hyper-Bright LED\n\nLB R99A\nSource: http://www.osram.convergy.de/ ... lb_r99a.pdf")
 		(property "Reference" "LED4"
-			(at -1.27 1.27 0)
+			(at -1.27 1.9511 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "4eac115a-d3fe-4b4d-9ccd-e28282c61025")
@@ -10576,7 +10579,7 @@
 		(at 187.5011 102.5036)
 		(descr "TEST PAD")
 		(property "Reference" "TD_OUT_L_AMP0"
-			(at -1.27 -1.651 0)
+			(at -5.9011 -4.9036 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "bfe0de94-7683-49bf-ab5d-40e2cf316cb6")
@@ -10649,7 +10652,7 @@
 		(at 103.5011 124.5036)
 		(descr "TEST PAD")
 		(property "Reference" "MOT_VCC0"
-			(at -1.27 -1.651 0)
+			(at -5.6011 -2.0036 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "7dcff71f-6c3a-4c51-8914-61118f3ca03a")
@@ -10722,7 +10725,7 @@
 		(at 175.75 109.75 -90)
 		(descr "CAPACITOR")
 		(property "Reference" "C17"
-			(at -0.635 -0.635 270)
+			(at -2.05 1.75 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "d8679488-b912-4014-bc8d-121e886f5af1")
@@ -10913,7 +10916,7 @@
 		(at 172.5011 127.5036)
 		(descr "TEST PAD")
 		(property "Reference" "TD_R_RCV0"
-			(at -1.27 -1.651 0)
+			(at -4.2011 -1.8036 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "41e4c435-266b-4d69-84a7-496d7c8e4af8")
@@ -10986,7 +10989,7 @@
 		(at 175.4191 130.0576)
 		(descr "RESISTOR")
 		(property "Reference" "R56"
-			(at -0.635 -1.27 0)
+			(at -1.7191 -0.983 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "a17df2e5-8068-4c17-be61-a091547d102e")
@@ -11177,7 +11180,7 @@
 		(at 162.6886 140.5036)
 		(descr "TEST PAD")
 		(property "Reference" "TD_OUT_R0"
-			(at -1.27 -1.651 0)
+			(at -5.1886 3.1964 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "2ec38b74-1861-419a-b609-49c646b5ca88")
@@ -11250,7 +11253,7 @@
 		(at 136 89.5)
 		(descr "TEST PAD")
 		(property "Reference" "UNK5V0"
-			(at -1.27 -1.651 0)
+			(at -3.9 -1.5 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "068e700a-2991-45ef-8edc-44dba405eedd")
@@ -11326,6 +11329,7 @@
 		(property "Reference" "H5"
 			(at 0 -3.15 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "7b4de6de-003f-495d-b950-24785a552f0d")
 			(effects
 				(font
@@ -11613,7 +11617,7 @@
 		(at 106.1992 136.8908)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R26"
-			(at -1.27 -1.27 0)
+			(at -1.27 2.8092 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "f82b9bad-bee0-4fbb-b4fe-b7b4a9e236df")
@@ -11804,7 +11808,7 @@
 		(at 163.5011 108.0036)
 		(descr "Full Color PLCC6 LED OVSTRGBBCR8\n\nSource: www.optekinc.com  .. ovstrgbbcr8.pdf")
 		(property "Reference" "LED5"
-			(at -3.81 -3.81 0)
+			(at -12.6011 1.4964 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "563ca4f0-686d-4670-b787-b61389f8f008")
@@ -12696,6 +12700,7 @@
 		(property "Reference" "H3"
 			(at 0 -4.15 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "859d1997-d73d-49db-a9d4-10b128f7ffde")
 			(effects
 				(font
@@ -12792,7 +12797,7 @@
 		(at 211 73.1)
 		(descr "CAPACITOR")
 		(property "Reference" "C52"
-			(at -0.635 -0.635 180)
+			(at 1.7 -2.8 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "108615fd-c854-430f-acc7-6f452340ef93")
@@ -12983,7 +12988,7 @@
 		(at 163.6051 120)
 		(descr "TEST PAD")
 		(property "Reference" "GND_5"
-			(at -1.27 -1.651 0)
+			(at -2.6051 -1.9 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "cce592af-cc71-467c-a81c-d74f41d940fe")
@@ -13056,7 +13061,7 @@
 		(at 171.7511 86.6286)
 		(descr "TEST PAD")
 		(property "Reference" "TD_OUT_L0"
-			(at -1.27 -1.651 0)
+			(at -0.693 3.162 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "5914eb08-eb95-4233-b8d0-1837857826d1")
@@ -13130,7 +13135,7 @@
 		(descr "DCDC-Converter, TRACO, TSR2-24xxN, TSR2-24xxxN, 2A, Rev. December 19. 2024, https://www.tracopower.com/products/tsr2n.pdf, generated with kicad-footprint-generator StandardBox_generator.py")
 		(tags "DCDC-Converter SWITCHING-REGULATOR STEP-DOWN TRACO TSR2N 2.54MM THT SIP-3 2A TSR3N")
 		(property "Reference" "U1"
-			(at -2.36 -5.92 90)
+			(at -5.5 12 180)
 			(layer "F.SilkS")
 			(uuid "f23c1b61-87fb-4619-8052-9f617e47ff51")
 			(effects
@@ -14094,7 +14099,7 @@
 		(at 164.0011 132.7536)
 		(descr "TEST PAD")
 		(property "Reference" "TD_R_VCC/2"
-			(at -1.27 -1.651 0)
+			(at -4.7011 -1.9536 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "6334b557-ed62-4495-9938-504bc95271b0")
@@ -14167,7 +14172,7 @@
 		(at 178.6261 118 180)
 		(descr "PIN HEADER")
 		(property "Reference" "JP8"
-			(at -2.6162 -1.8288 180)
+			(at 1.4261 2 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "f4c6867a-e1d3-48b3-bb2c-941c2ce9d5fb")
@@ -14438,7 +14443,7 @@
 		(at 108.4 90.9 180)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R23"
-			(at -1.27 -1.27 0)
+			(at -1.6 -1.6 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "80882472-3015-4ebf-bd67-cff597c69f20")
@@ -14629,7 +14634,7 @@
 		(at 195.5011 102.6286 90)
 		(descr "RESISTOR")
 		(property "Reference" "R64"
-			(at -0.635 -1.27 90)
+			(at 0 0.983 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "991b5322-63b0-4ffe-a3eb-dc3d2289df5f")
@@ -14820,7 +14825,7 @@
 		(at 165.7111 138.6156)
 		(descr "RESISTOR")
 		(property "Reference" "R55"
-			(at -0.635 -1.27 0)
+			(at -1.8111 -1.3156 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "913a7322-f7c4-4023-92d5-8f40ad80250a")
@@ -15011,7 +15016,7 @@
 		(at 113.8852 127.6828 90)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R25"
-			(at -1.27 -1.27 90)
+			(at 2.3828 -1.6852 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "73dbd915-e5e5-4200-b2e2-7de82afad345")
@@ -15726,7 +15731,7 @@
 		(at 181.5 106.5 180)
 		(descr "CAPACITOR")
 		(property "Reference" "C16"
-			(at -0.635 -0.635 180)
+			(at 1.473 0.983 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "0c044f8e-000c-4b72-a470-8c4d468b3b3c")
@@ -15917,7 +15922,7 @@
 		(at 172.5011 75.5036)
 		(descr "TEST PAD")
 		(property "Reference" "TD_L_RCV0"
-			(at -1.27 -1.651 0)
+			(at -4.2011 -1.8036 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "e1c69f16-93a5-4542-9bc3-6197fe62f581")
@@ -15990,7 +15995,7 @@
 		(at 192.2511 139.5036)
 		(descr "TEST PAD")
 		(property "Reference" "PT_R0"
-			(at -1.27 -1.651 0)
+			(at -2.3511 -2.0036 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "a41ae566-bb73-41d9-acd6-bc6cdd6772f8")
@@ -16875,7 +16880,7 @@
 		(at 168.7596 136.4626 -90)
 		(descr "RESISTOR")
 		(property "Reference" "R54"
-			(at -0.635 -1.27 90)
+			(at -3.3626 -1.9404 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "39cd903c-7c5d-4013-aec8-26bf7ab2ca3a")
@@ -17066,7 +17071,7 @@
 		(at 155 117)
 		(descr "Solder jumper")
 		(property "Reference" "RPISCL0"
-			(at -1.651 -1.143 180)
+			(at 4.2 -2.5 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "56e0582f-8c3d-4765-b07c-2d80b9934504")
@@ -17288,7 +17293,7 @@
 		(at 99.3 77.7 -90)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R14"
-			(at -1.27 -1.27 270)
+			(at 0.6 4.9 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "9ed19a17-9b35-4cab-8b79-24ffed88e29e")
@@ -18414,7 +18419,7 @@
 		(at 123.5011 138.5036)
 		(descr "TEST PAD")
 		(property "Reference" "GND_1"
-			(at -1.27 -1.651 0)
+			(at -1.7011 3.3964 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "8ca14354-f86e-4052-a909-a126ff4e6128")
@@ -18487,7 +18492,7 @@
 		(at 146.5011 71.2536)
 		(descr "HEADER")
 		(property "Reference" "P3"
-			(at -7.5 -5 0)
+			(at -0.9011 -4.4536 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "77ff5d9b-54b3-4aa8-9102-fcca11347fcc")
@@ -19483,7 +19488,7 @@
 		(at 186.8761 109.3161)
 		(descr "TEST PAD")
 		(property "Reference" "TD_OUT_R_AMP0"
-			(at -1.27 -1.651 0)
+			(at -5.2761 4.0839 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "feaee6bb-1bbb-449c-bccd-be32b0c611be")
@@ -19556,7 +19561,7 @@
 		(at 169.7511 119.1286 -90)
 		(descr "RESISTOR")
 		(property "Reference" "R72"
-			(at -0.635 -1.27 90)
+			(at 2.4714 -0.983 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "9f648b84-1fc4-4225-b895-234479a80546")
@@ -19747,7 +19752,7 @@
 		(at 99.5772 125.7908 -90)
 		(descr "Ceramic Chip Capacitor KEMET 1206 reflow solder\n\nMetric Code Size 3216")
 		(property "Reference" "C12"
-			(at -1.6 -1.1 90)
+			(at -0.3908 1.9772 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "42154984-4c2e-49ae-b1bf-519319be8d8c")
@@ -19885,7 +19890,7 @@
 		(uuid "dcc2a720-5ecf-49fd-be12-8b16b8fc9b46")
 		(at 181.5 109.76 90)
 		(property "Reference" "U3"
-			(at -2.54 -2.54 90)
+			(at -0.84 -4.3 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "71770205-047d-46d6-a715-ac944a4c1340")
@@ -20287,7 +20292,7 @@
 		(at 120.3712 134.2408)
 		(descr "Hyper CHIPLED Hyper-Bright LED\n\nLB R99A\nSource: http://www.osram.convergy.de/ ... lb_r99a.pdf")
 		(property "Reference" "LED8"
-			(at -1.27 1.27 90)
+			(at -2.2712 3.7592 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "54aba650-5ff1-43b4-8f35-29d9e87fa266")
@@ -20462,7 +20467,7 @@
 		(at 164.7511 80.6286)
 		(descr "TEST PAD")
 		(property "Reference" "TD_L_VCC/2"
-			(at -1.27 -1.651 0)
+			(at -11.7511 1.4714 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "0125310c-0286-48c9-81e3-d54c5582c2f3")
@@ -20535,7 +20540,7 @@
 		(at 98.5252 130.5308 90)
 		(descr "TO-220 P-TO220-5/1")
 		(property "Reference" "MVREG0"
-			(at -4.572 8.89 0)
+			(at 0.4308 -1.4252 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "2cdc0c35-30fa-4038-abdd-32d7a7461c9e")
@@ -20956,7 +20961,7 @@
 		(at 194.5011 87.5036)
 		(descr "TEST PAD")
 		(property "Reference" "PT_L0"
-			(at -1.27 -1.651 0)
+			(at -2.5011 -1.6036 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "e2fe5b28-1a52-47ca-8a09-c97a3f24ad6c")
@@ -21029,7 +21034,7 @@
 		(at 165.7111 86.6156)
 		(descr "RESISTOR")
 		(property "Reference" "R41"
-			(at -0.635 -1.27 0)
+			(at -5.6111 0.5844 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "77bc484f-ed0b-48a4-bbe8-06fb1bc35e70")
@@ -21220,7 +21225,7 @@
 		(at 203.0011 140.5036)
 		(descr "HEADER")
 		(property "Reference" "MOT_PWR_F_L0"
-			(at -3.75 -5 0)
+			(at -4.7011 -4.5036 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "7e3d549d-e0ce-44e8-9adf-6bc4f852f51f")
@@ -22032,7 +22037,7 @@
 		(at 169.2511 84.5036 90)
 		(descr "CAPACITOR")
 		(property "Reference" "C33"
-			(at -1.27 -1.27 90)
+			(at -0.2964 -4.9511 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "d286cb24-f41d-4aec-a537-6c631d94ce55")
@@ -23210,7 +23215,7 @@
 		(at 158.5011 100.6286)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R75"
-			(at -1.27 -1.27 180)
+			(at -1.973 -0.983 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "d3358fe4-d56c-41d1-baa2-9a12d198a7d6")
@@ -23401,7 +23406,7 @@
 		(at 199.9 97.4)
 		(descr "TEST PAD")
 		(property "Reference" "GND_4"
-			(at -1.27 -1.651 0)
+			(at -1.6 -1.6 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "da9bb150-2847-42ff-91d0-1a418c9ed488")
@@ -23474,7 +23479,7 @@
 		(at 134.3761 73.5036)
 		(descr "CHIPLED\n\nSource: http://www.osram.convergy.de/ ... LG_R971.pdf")
 		(property "Reference" "LED10"
-			(at -1.27 1.27 90)
+			(at -5.1761 3.3964 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "9f488255-a202-4c23-9579-fae422a9c3dc")
@@ -23766,7 +23771,7 @@
 		(at 124.5 80.1 -90)
 		(descr "TEST PAD")
 		(property "Reference" "VIN0"
-			(at -1.27 -1.651 270)
+			(at 0.9 -1.7 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "807386e2-59ca-43de-9e4d-ee5c4c03d4a5")
@@ -23839,7 +23844,7 @@
 		(at 185.7511 118.3786)
 		(descr "TEST PAD")
 		(property "Reference" "TD_OUT_AMP0"
-			(at -1.27 -1.651 0)
+			(at 1.9489 0 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "cea7981e-975a-4cfe-9f58-1f686fdfaabd")
@@ -23912,7 +23917,7 @@
 		(at 169.0851 88.8076)
 		(descr "RESISTOR")
 		(property "Reference" "R40"
-			(at -0.635 -1.27 0)
+			(at -5.6851 0.983 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "76ce4880-d2cf-42f4-9a66-a6baee7eb94a")
@@ -24103,7 +24108,7 @@
 		(at 205.5011 138.2536 -90)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R13"
-			(at -1.27 1.27 270)
+			(at -4.1536 1.5 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "47c69f3e-0338-4ee9-84c3-6ffcde30780b")
@@ -24296,7 +24301,7 @@
 		(at 113.4 90.8 180)
 		(descr "CAPACITOR")
 		(property "Reference" "C15"
-			(at -1.27 1.27 180)
+			(at 2 3 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "025306ee-0085-46cb-9778-632443d35376")
@@ -24489,7 +24494,7 @@
 		(at 189.9911 129.1996)
 		(descr "RESISTOR")
 		(property "Reference" "R52"
-			(at -0.635 1.27 0)
+			(at -1.6911 1.5004 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "c5b90b91-b01e-4bf7-be67-e1433c5db169")
@@ -24682,7 +24687,7 @@
 		(at 171.1691 128.2116 180)
 		(descr "RESISTOR")
 		(property "Reference" "R48"
-			(at -0.635 1.27 0)
+			(at 1.7691 -0.4884 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "955d5d6b-4b13-4763-bc77-4c30972c3cfb")
@@ -24875,7 +24880,7 @@
 		(at 180.6971 126.5036 90)
 		(descr "RESISTOR")
 		(property "Reference" "R53"
-			(at -0.635 1.27 270)
+			(at -3.3964 2.1029 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "64bf75ec-bddc-4341-a486-9748185d4fa2")
@@ -25068,7 +25073,7 @@
 		(at 166.5011 125.5036 -90)
 		(descr "CAPACITOR")
 		(property "Reference" "C37"
-			(at -1.27 1.27 270)
+			(at -0.8036 4.6011 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "b0bd3624-6088-4312-860a-f477951743c3")
@@ -25261,7 +25266,7 @@
 		(at 173.8761 131.0036 180)
 		(descr "RESISTOR")
 		(property "Reference" "R46"
-			(at -0.635 1.27 0)
+			(at 2.3761 -0.7964 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "0ed2accd-75ec-4b1a-b205-9b91de44b28e")
@@ -25454,7 +25459,7 @@
 		(at 167 138.4 180)
 		(descr "RESISTOR")
 		(property "Reference" "R45"
-			(at -0.635 1.27 0)
+			(at -1.6 -2.9 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "5cca0789-eccc-4491-9ed1-91505917fa2a")
@@ -25647,7 +25652,7 @@
 		(at 168.2931 83.1 90)
 		(descr "RESISTOR")
 		(property "Reference" "R33"
-			(at -0.635 1.27 270)
+			(at 2.2 2.8069 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "c3987fd1-1a12-4e09-b759-f65617123492")
@@ -25840,7 +25845,7 @@
 		(at 188.0011 87.0036)
 		(descr "CAPACITOR")
 		(property "Reference" "C32"
-			(at -1.27 1.27 0)
+			(at 2.2989 -0.5036 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "75a2292f-c60a-40d9-ab81-4fd26b26981b")
@@ -26033,7 +26038,7 @@
 		(at 189.1261 135.7536 90)
 		(descr "CAPACITOR")
 		(property "Reference" "C46"
-			(at -1.27 1.27 270)
+			(at -0.8464 5.0739 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "508bb050-e613-47b6-8728-d3a2ed073490")
@@ -26226,7 +26231,7 @@
 		(at 188.0011 139.0036)
 		(descr "CAPACITOR")
 		(property "Reference" "C47"
-			(at -1.27 1.27 0)
+			(at -0.2011 1.2964 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "8ee51fd0-c3af-41aa-8429-5aaee4f6f875")
@@ -26419,7 +26424,7 @@
 		(at 182.8761 83.7536 90)
 		(descr "RESISTOR")
 		(property "Reference" "R36"
-			(at -0.635 1.27 270)
+			(at -1.973 0.983 270)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "f32b2f32-7605-4465-a47e-de5a18149505")
@@ -26612,7 +26617,7 @@
 		(at 171.1691 76.2116 180)
 		(descr "RESISTOR")
 		(property "Reference" "R34"
-			(at -0.635 1.27 0)
+			(at -0.859 -2.792 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "27060467-e357-4ebb-99fb-3c1d257d6772")
@@ -26805,7 +26810,7 @@
 		(at 133 123.5 -90)
 		(descr "PIN HEADER")
 		(property "Reference" "JP5"
-			(at -2.6162 1.8288 90)
+			(at 0.7 6.4 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "f36e9bc1-2150-4265-bda5-c7f6492400c0")
@@ -27078,7 +27083,7 @@
 		(at 178.6391 137.2536 90)
 		(descr "CAPACITOR")
 		(property "Reference" "C40"
-			(at -1.27 1.27 270)
+			(at -4.3464 0.9609 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "c5a63242-672c-4d22-81a6-3306834131cc")
@@ -27271,7 +27276,7 @@
 		(at 170.1011 72.6776 90)
 		(descr "CAPACITOR")
 		(property "Reference" "C27"
-			(at -1.27 1.27 270)
+			(at 2.9776 1.681 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "cab247f1-1733-46a6-a951-b8c6db96a60e")
@@ -27464,7 +27469,7 @@
 		(at 187.0011 135.7536 90)
 		(descr "CAPACITOR")
 		(property "Reference" "C45"
-			(at -1.27 1.27 270)
+			(at 1.973 3.108 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "15fe0843-9858-42b3-9558-2d22e6c37841")
@@ -27657,7 +27662,7 @@
 		(at 158.25 103.5)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R7"
-			(at -1.27 1.27 180)
+			(at 1.05 3.2 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "0793f552-476b-43f6-bb29-059150dd1294")
@@ -28185,7 +28190,7 @@
 		(at 205.5011 73.2536 -90)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R16"
-			(at -1.27 1.27 270)
+			(at 3.8464 1.2011 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "6ea74062-899f-4fef-b19a-6d808bba2d90")
@@ -28378,7 +28383,7 @@
 		(at 180.7511 85.2536 -90)
 		(descr "RESISTOR")
 		(property "Reference" "R37"
-			(at -0.635 1.27 270)
+			(at 3.2464 2.1511 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "b17f67f3-704b-43b3-8535-815c429bb7f1")
@@ -28571,7 +28576,7 @@
 		(at 178.0011 79.0036 180)
 		(descr "CAPACITOR")
 		(property "Reference" "C24"
-			(at -1.27 1.27 0)
+			(at -1.9989 1.3036 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "01ea2b2d-dd5a-4a44-a5b8-e5206a4dd531")
@@ -28764,7 +28769,7 @@
 		(at 165.5011 129.3786 180)
 		(descr "RESISTOR")
 		(property "Reference" "R44"
-			(at -0.635 1.27 0)
+			(at 2.2011 -0.7214 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "2573430f-d794-46e7-bef6-22c9bd34c8fd")
@@ -28957,7 +28962,7 @@
 		(at 173.7551 124.7576 180)
 		(descr "SMALL OUTLINE TRANSISTOR\n\nreflow soldering")
 		(property "Reference" "IC7"
-			(at -1.905 1.905 0)
+			(at -1.0449 1.983 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "f1e5a922-24d4-4093-b3eb-dda3107bc656")
@@ -29183,7 +29188,7 @@
 		(at 180.7511 137.2536 -90)
 		(descr "RESISTOR")
 		(property "Reference" "R51"
-			(at -0.635 1.27 270)
+			(at 2.9464 1.2511 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "05fa37c0-022b-4efb-bb04-28f1f579b59d")
@@ -29376,7 +29381,7 @@
 		(at 120.11 89.945)
 		(descr "CAPACITOR")
 		(property "Reference" "C14"
-			(at -1.27 1.27 180)
+			(at 1.59 -1.245 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "dfd75a1d-472a-4913-905a-322de4842a58")
@@ -29569,10 +29574,10 @@
 		(at 184.5991 77.3916 180)
 		(descr "Small Outline Package 8\nNS Package M08A")
 		(property "Reference" "IC4"
-			(at -2.667 -1.905 270)
+			(at -5.4009 1.6916 0)
 			(unlocked yes)
 			(layer "B.SilkS")
-			(uuid "502908df-0ee1-45ec-a577-07295ab251fc")
+			(uuid "fbb509f3-bb83-4d13-843b-476fefa64197")
 			(effects
 				(font
 					(size 1.176528 1.176528)
@@ -29585,7 +29590,7 @@
 			(at 3.937 -1.905 270)
 			(unlocked yes)
 			(layer "B.Fab")
-			(uuid "772fee0c-758b-4166-a480-478f6ed26e85")
+			(uuid "5d9bbe66-3a50-4072-b6bb-5034bad6c82c")
 			(effects
 				(font
 					(size 1.176528 1.176528)
@@ -29598,7 +29603,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "a948e8a1-03b3-416f-b434-67fd91c3d805")
+			(uuid "515ce2e0-b310-4fab-af41-3a604fbddb8b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29611,7 +29616,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "bf7cbd20-e5d1-4c5b-af67-3d413403c32a")
+			(uuid "8188bfe6-a298-41e4-96db-b6a867783079")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29893,7 +29898,7 @@
 		(at 182.8761 135.7536 90)
 		(descr "RESISTOR")
 		(property "Reference" "R50"
-			(at -0.635 1.27 270)
+			(at -1.973 0.983 270)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "72b176e7-45d8-46dd-8a24-d89a87eb4469")
@@ -30086,7 +30091,7 @@
 		(at 147.9 72.9 -90)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R61"
-			(at -1.27 1.27 270)
+			(at -0.5 -1.4 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "ee90e56a-28b5-40b1-8f83-c95173d7a895")
@@ -30099,7 +30104,7 @@
 			)
 		)
 		(property "Value" "324"
-			(at -1.27 -2.54 270)
+			(at -0.9 -3.9 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(uuid "c0d13c33-cea4-49b1-9169-715856fe0dc8")
@@ -30279,7 +30284,7 @@
 		(at 178.0011 131.0036 180)
 		(descr "CAPACITOR")
 		(property "Reference" "C39"
-			(at -1.27 1.27 0)
+			(at -1.27 1.1036 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "adf101f2-418c-4365-abb0-3db1978c21c1")
@@ -30472,7 +30477,7 @@
 		(at 173.8761 133.1286 180)
 		(descr "CAPACITOR")
 		(property "Reference" "C38"
-			(at -1.27 1.27 0)
+			(at 1.973 -0.983 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "c1f0fd3e-6b4c-4d46-9b98-e36b213e8dbb")
@@ -30665,7 +30670,7 @@
 		(at 120.501278 79 90)
 		(descr "PIN HEADER")
 		(property "Reference" "JP6"
-			(at -2.6162 1.8288 270)
+			(at -1.1 -2.601278 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "d2c85cf4-adab-4032-baab-d746ba6e3d46")
@@ -30938,7 +30943,7 @@
 		(at 168.2931 135.3376 90)
 		(descr "RESISTOR")
 		(property "Reference" "R47"
-			(at -0.635 1.27 270)
+			(at 1.7376 -0.5931 90)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "6ab3abff-ab93-4d47-b7e2-85db4a020c5a")
@@ -31131,7 +31136,7 @@
 		(at 178.6391 85.2536 90)
 		(descr "CAPACITOR")
 		(property "Reference" "C25"
-			(at -1.27 1.27 270)
+			(at -4.6464 -0.1391 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "c1f2aa95-5691-486d-a52e-4544183e87b1")
@@ -31324,7 +31329,7 @@
 		(at 197.2511 142.0036 90)
 		(descr "CAPACITOR")
 		(property "Reference" "C53"
-			(at -0.635 0.635 270)
+			(at 0 -0.983 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "4c3505b2-6d6a-45a1-b864-56a3e9480d09")
@@ -31852,7 +31857,7 @@
 		(at 165.5011 131.5036)
 		(descr "CAPACITOR")
 		(property "Reference" "C35"
-			(at -1.27 1.27 0)
+			(at -5.6011 -0.7036 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "8e54d2d7-681a-4534-b913-807980533a02")
@@ -32045,7 +32050,7 @@
 		(at 187.0011 83.7536 90)
 		(descr "CAPACITOR")
 		(property "Reference" "C30"
-			(at -1.27 1.27 270)
+			(at 2.1536 1.0989 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "87dfff89-8c80-4b26-a521-08dde97f9258")
@@ -32238,7 +32243,7 @@
 		(at 184 123.5 180)
 		(descr "CAPACITOR")
 		(property "Reference" "C44"
-			(at -1.27 1.27 0)
+			(at -1.7 1.2 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "c2e21cf7-dee1-4e98-8eb9-923f4e0f5bbb")
@@ -32431,7 +32436,7 @@
 		(at 165.5011 77.5036 180)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R30"
-			(at -1.27 1.27 0)
+			(at 2.7011 -0.5964 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "a668bb4d-06ac-4dc6-a023-d9f1e2613164")
@@ -32624,7 +32629,7 @@
 		(at 189.9911 77.1996)
 		(descr "RESISTOR")
 		(property "Reference" "R38"
-			(at -0.635 1.27 0)
+			(at 2.1089 -0.5996 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "26a096b8-8cb6-4ec9-a697-584a2a581ce2")
@@ -32817,7 +32822,7 @@
 		(at 180.6971 74.5036 90)
 		(descr "RESISTOR")
 		(property "Reference" "R39"
-			(at -0.635 1.27 270)
+			(at 2.5206 1.3299 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "8f5948e0-b46f-41dd-b3a4-5593f0db7693")
@@ -34042,7 +34047,7 @@
 			)
 		)
 		(fp_text user "40"
-			(at 23.241 -4.699 180)
+			(at 25.2989 -4.8036 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "a524ca66-ba32-4ddd-8454-315bf11709d9")
@@ -34710,7 +34715,7 @@
 		(at 165.5011 79.6286)
 		(descr "CAPACITOR")
 		(property "Reference" "C20"
-			(at -1.27 1.27 0)
+			(at -5.9011 -0.6286 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "8f77a51f-e191-4efe-9b26-350f3aec9d7f")
@@ -34903,7 +34908,7 @@
 		(at 193.7511 103.5036 180)
 		(descr "RESISTOR")
 		(property "Reference" "R71"
-			(at -0.635 1.27 0)
+			(at -1.5489 1.7036 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "7054e34e-54fe-47aa-9eb2-dca9051f3118")
@@ -35096,7 +35101,7 @@
 		(at 145.9 72.8)
 		(descr "CHIPLED\n\nSource: http://www.osram.convergy.de/ ... LG_R971.pdf")
 		(property "Reference" "LED11"
-			(at -1.27 -1.27 270)
+			(at -6.7 -0.5 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "0730859c-e152-498b-b169-b72eecc7cd17")
@@ -35390,7 +35395,7 @@
 		(at 201.5011 72.5036 180)
 		(descr "10-lead MSOP w/ center GND pad")
 		(property "Reference" "DRV_F_R0"
-			(at -1.778 -1.35 270)
+			(at -1.5 3 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "0ff8f5de-88b4-43ff-b9be-36dae09c9b33")
@@ -35755,7 +35760,7 @@
 			(solder_mask_margin 0.0508)
 			(solder_paste_margin -0.0508)
 			(thermal_bridge_angle 0)
-			(uuid "7e339a65-4d5c-49ca-a0e0-a2e1a6240d8b")
+			(uuid "7cfc266e-6c96-476b-aa66-c2e261517cc8")
 		)
 		(pad "6" smd rect
 			(at 1 2.1095 180)
@@ -35836,7 +35841,7 @@
 		(at 177.3891 124.6616 90)
 		(descr "CAPACITOR")
 		(property "Reference" "C41"
-			(at -1.27 1.27 270)
+			(at 2.1616 1.8109 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "abbdf146-627e-4d0f-b57d-64444f5103bc")
@@ -36029,7 +36034,7 @@
 		(at 177.3891 72.6616 90)
 		(descr "CAPACITOR")
 		(property "Reference" "C26"
-			(at -1.27 1.27 270)
+			(at 2.9616 2.2109 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "84b2b122-e677-471b-a515-896afa900818")
@@ -36222,7 +36227,7 @@
 		(at 197.7511 74.5036 -90)
 		(descr "CAPACITOR")
 		(property "Reference" "C60"
-			(at -0.635 0.635 270)
+			(at 2.5964 1.4511 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "d993991b-dab1-4c54-8244-c423722729b2")
@@ -36415,7 +36420,7 @@
 		(at 183.8761 139.0036 180)
 		(descr "CAPACITOR")
 		(property "Reference" "C43"
-			(at -1.27 1.27 0)
+			(at -3.0239 -2.6964 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "165b061e-47dc-4cf6-abf5-58284eb0f971")
@@ -36608,7 +36613,7 @@
 		(at 183.8761 87.0036 180)
 		(descr "CAPACITOR")
 		(property "Reference" "C28"
-			(at -1.27 1.27 0)
+			(at -2.4239 -2.8964 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "881e2dba-8b0d-424c-b18b-376d68accf25")
@@ -36801,7 +36806,7 @@
 		(at 166.5011 73.5036 -90)
 		(descr "CAPACITOR")
 		(property "Reference" "C22"
-			(at -1.27 1.27 270)
+			(at -5.1036 2.1011 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "a65350c2-f807-48a7-a05b-d80df3d780ff")
@@ -36994,7 +36999,7 @@
 		(at 179.4991 81.2956)
 		(descr "RESISTOR")
 		(property "Reference" "R35"
-			(at -0.635 1.27 0)
+			(at -1.973 0.983 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "0745d4fe-7aeb-416c-94ee-3df4198bad19")
@@ -37187,7 +37192,7 @@
 		(at 201.5011 137.5036 180)
 		(descr "10-lead MSOP w/ center GND pad")
 		(property "Reference" "DRV_F_L0"
-			(at -1.778 -1.35 270)
+			(at -1.6989 2.9036 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "6f30a64d-79b3-4d33-b511-2ab639f8c362")
@@ -37552,7 +37557,7 @@
 			(solder_mask_margin 0.0508)
 			(solder_paste_margin -0.0508)
 			(thermal_bridge_angle 0)
-			(uuid "7bdd80e1-f8f0-4b5f-ad9d-b2dc3a3a3916")
+			(uuid "06192d57-8ed6-4426-bf36-db5bb19257ad")
 		)
 		(pad "6" smd rect
 			(at 1 2.1095 180)
@@ -37633,7 +37638,7 @@
 		(at 170.1011 124.6776 90)
 		(descr "CAPACITOR")
 		(property "Reference" "C42"
-			(at -1.27 1.27 270)
+			(at 2.1776 1.3989 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "88fc26f0-1116-4a4a-ab5a-1d6a8959c884")
@@ -37826,7 +37831,7 @@
 		(at 174.0011 81.1286 180)
 		(descr "CAPACITOR")
 		(property "Reference" "C23"
-			(at -1.27 1.27 0)
+			(at -1.7989 -2.3714 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "bd2b4bae-b351-40e3-b4b6-1d8b11613ba7")
@@ -38019,7 +38024,7 @@
 		(at 184.5991 129.3916 180)
 		(descr "Small Outline Package 8\nNS Package M08A")
 		(property "Reference" "IC8"
-			(at -2.667 -1.905 270)
+			(at -5.4009 2.3916 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "b900f399-ebf0-4662-b110-61628ec5044c")
@@ -38343,7 +38348,7 @@
 		(at 165.8 83.1 -90)
 		(descr "CAPACITOR")
 		(property "Reference" "C21"
-			(at -1.27 1.27 270)
+			(at -0.8 4.9 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "7acd09ab-6b08-4b71-8712-3eaae2a9a412")
@@ -38536,7 +38541,7 @@
 		(at 165.8051 135.3416 -90)
 		(descr "CAPACITOR")
 		(property "Reference" "C36"
-			(at -1.27 1.27 270)
+			(at -0.6416 4.8051 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "802f479d-32dd-46be-819e-47c6ec7cce48")
@@ -38729,7 +38734,7 @@
 		(at 189.1261 83.7536 90)
 		(descr "CAPACITOR")
 		(property "Reference" "C31"
-			(at -1.27 1.27 270)
+			(at -0.4464 4.5739 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "fef22676-efca-4e27-8b43-db19fcd7ca92")
@@ -38742,7 +38747,7 @@
 			)
 		)
 		(property "Value" "33nF"
-			(at -1.27 -2.54 270)
+			(at -1.27 -2.7261 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(uuid "91601f20-653f-4d14-a32d-38d38bb292dd")
@@ -38922,7 +38927,7 @@
 		(at 184 71 180)
 		(descr "CAPACITOR")
 		(property "Reference" "C29"
-			(at -1.27 1.27 0)
+			(at -1.8 1.7 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "0acdb9d6-d309-486b-aa75-0f099f14dd7b")
@@ -39115,7 +39120,7 @@
 		(at 167.0911 86.2496 180)
 		(descr "RESISTOR")
 		(property "Reference" "R31"
-			(at -0.635 1.27 0)
+			(at -1.994 -2.558 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "19ef39c0-1bc0-4c5d-bb7f-afd2df8c8d1c")
@@ -39308,7 +39313,7 @@
 		(at 174.0011 79.0036 180)
 		(descr "RESISTOR")
 		(property "Reference" "R32"
-			(at -0.635 1.27 0)
+			(at -2.0989 1.3036 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "f7a61939-0ee0-473e-8e96-5dc771018df9")
@@ -39501,7 +39506,7 @@
 		(at 179.4991 133.2956)
 		(descr "RESISTOR")
 		(property "Reference" "R49"
-			(at -0.635 1.27 0)
+			(at -1.6991 0.983 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "a6303f6f-90af-445d-ab43-15a54217a0a0")
@@ -39694,7 +39699,7 @@
 		(at 173.7551 72.7576 180)
 		(descr "SMALL OUTLINE TRANSISTOR\n\nreflow soldering")
 		(property "Reference" "IC3"
-			(at -1.905 1.905 0)
+			(at -1.4449 3.0576 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "8a723a28-2063-4107-8861-3b985e5d8802")
