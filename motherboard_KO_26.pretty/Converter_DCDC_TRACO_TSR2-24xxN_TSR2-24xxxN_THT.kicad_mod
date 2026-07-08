@@ -1,0 +1,189 @@
+(footprint "Converter_DCDC_TRACO_TSR2-24xxN_TSR2-24xxxN_THT"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "DCDC-Converter, TRACO, TSR2-24xxN, TSR2-24xxxN, 2A, Rev. December 19. 2024, https://www.tracopower.com/products/tsr2n.pdf, generated with kicad-footprint-generator StandardBox_generator.py")
+	(tags "DCDC-Converter SWITCHING-REGULATOR STEP-DOWN TRACO TSR2N 2.54MM THT SIP-3 2A TSR3N")
+	(property "Reference" "REF**"
+		(at -2.36 -5.92 0)
+		(layer "F.SilkS")
+		(uuid "b5444ebe-a74d-4036-a510-ae91c7dbad38")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Converter_DCDC_TRACO_TSR2-24xxN_TSR2-24xxxN_THT"
+		(at -2.36 10.99 0)
+		(layer "F.Fab")
+		(uuid "954da8ee-43af-476e-b9a4-d6088ac40ae4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "752c08bc-b00d-4480-8180-fb567f2e1c0a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7ba9ced9-53ef-408c-a1f0-cb80ff9ebd57")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6.77 -5.07)
+		(end 2.05 -5.07)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cebd3bd0-3976-4566-9da5-2c49a4a0f978")
+	)
+	(fp_line
+		(start -6.77 -0.296)
+		(end -6.77 -5.07)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8c04c6c3-f0ba-47d6-bdb4-b2fdfbc72304")
+	)
+	(fp_line
+		(start -6.77 10.15)
+		(end -6.77 0.296)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c249fe7c-ad0e-4a2c-84bb-19f48f020f2b")
+	)
+	(fp_line
+		(start 2.05 -5.07)
+		(end 2.05 10.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2b60a771-022f-4228-9f9c-b96ccaa9372e")
+	)
+	(fp_line
+		(start 2.05 10.15)
+		(end -6.77 10.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a03d2af8-70f2-49c7-9ee0-4b875d74b539")
+	)
+	(fp_poly
+		(pts
+			(xy -6.77 0) (xy -7.24 0.34) (xy -7.24 -0.34)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "0a0fd1be-1813-494f-914a-9245b55a3210")
+	)
+	(fp_rect
+		(start -6.91 -5.21)
+		(end 2.19 10.29)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "5866c43c-4dc0-440e-a900-9ba22b4f4464")
+	)
+	(fp_poly
+		(pts
+			(xy -6.16 -3.46) (xy -6.16 9.54) (xy 1.44 9.54) (xy 1.44 -4.46) (xy -5.16 -4.46)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "43abb412-5e5c-4797-9281-83a9daa43fc7")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -2.36 2.54 0)
+		(layer "F.Fab")
+		(uuid "7306abd1-5fe2-4b13-9324-9049c397e118")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 2 2)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.125)
+		(uuid "6118e0fa-5b9e-47e5-93ce-4729d17bb58b")
+	)
+	(pad "2" thru_hole circle
+		(at 0 2.54)
+		(size 2 2)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "24cd272b-d8aa-46ea-95f7-7c5cf8223288")
+	)
+	(pad "3" thru_hole circle
+		(at 0 5.08)
+		(size 2 2)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1d44fe9d-9aac-4893-9104-2b0037706ad0")
+	)
+	(embedded_fonts no)
+	(model "/home/joonas/Documents/LIB_TSR_2-2450N/TSR_2-2450N/3D/TSR_2-2450N.stp"
+		(offset
+			(xyz 1.5 4.5 11)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -180 -0 90)
+		)
+	)
+)

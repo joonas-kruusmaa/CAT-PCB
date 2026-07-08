@@ -8,7 +8,7 @@
 		(at -1.778 1.35 90)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "413f3e15-4a6f-43b8-824b-22ef1b495def")
+		(uuid "790d5c9b-57c0-4334-ad78-901c0d9c60f9")
 		(effects
 			(font
 				(size 0.48768 0.48768)
@@ -21,7 +21,7 @@
 		(at 1.778 1.35 90)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "8e2cba31-ff80-4eef-87ce-cfc59bc0cc42")
+		(uuid "71ce8d90-5cf8-4799-8ed7-0a881d7bda67")
 		(effects
 			(font
 				(size 0.48768 0.48768)
@@ -34,7 +34,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7a700f16-b71c-4e81-b458-249b24d126ea")
+		(uuid "0ccc0aa5-8c93-4a8a-b755-47aafa0e5182")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -46,7 +46,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2481d4a5-aa8a-4db0-8146-decf2ae944d3")
+		(uuid "fbe19a58-cfcf-49c7-97bb-3e0f29a79330")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -91,7 +91,7 @@
 		)
 		(stroke
 			(width 0)
-			(type default)
+			(type solid)
 		)
 		(fill yes)
 		(layer "F.Paste")
@@ -333,30 +333,12 @@
 		(thermal_bridge_angle 0)
 		(uuid "23cbe091-614c-4d99-a607-e901207aab0b")
 	)
-	(pad "5" smd custom
-		(at 0 0 180)
-		(size 2 1.8)
-		(layers "F.Cu" "F.Mask")
-		(solder_mask_margin 0.0508)
-		(solder_paste_margin -0.09)
-		(zone_connect 2)
-		(thermal_bridge_angle 0)
-		(options
-			(clearance outline)
-			(anchor rect)
-		)
-		(primitives
-			(gr_poly
-				(pts
-					(xy 1.4365 1.0635) (xy -1.4365 1.0635) (xy -1.4365 2.5635) (xy -2.5635 2.5635) (xy -2.5635 -2.5635)
-					(xy -0.9365 -2.5635) (xy -0.9365 -1.0635) (xy 1.4365 -1.0635) (xy 1.4365 -2.5635) (xy 2.5635 -2.5635)
-					(xy 2.5635 2.5635) (xy 1.4365 2.5635)
-				)
-				(width 0)
-				(fill yes)
-			)
-		)
-		(uuid "4324d3c8-1d7e-427b-8bce-9487313d59a6")
+	(pad "5" smd rect
+		(at 0 0)
+		(size 3.048 3.048)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "1416b37c-eafc-4b04-9002-06ac81c34ac8")
 	)
 	(pad "5" smd rect
 		(at 1 2.1095)

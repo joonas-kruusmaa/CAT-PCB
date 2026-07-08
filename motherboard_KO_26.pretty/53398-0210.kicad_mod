@@ -790,9 +790,9 @@
 		(uuid "b465719e-17e6-4060-ab50-41b07c55bf25")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_PicoBlade_53261-0271_1x02-1MP_P1.25mm_Horizontal.step"
+	(model "${KICAD9_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_PicoBlade_53398-0271_1x02-1MP_P1.25mm_Vertical.step"
 		(offset
-			(xyz 0 2.3 0)
+			(xyz 0 1.2 0)
 		)
 		(scale
 			(xyz 1 1 1)
