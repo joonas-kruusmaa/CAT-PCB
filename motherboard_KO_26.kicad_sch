@@ -7641,7 +7641,7 @@
 					)
 				)
 			)
-			(property "Footprint" "motherboard_KO_26:B2,54"
+			(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 				(at 0.254 -10.922 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -22962,6 +22962,12 @@
 		(uuid "58fb9f29-1550-47ce-b771-0265dbacd4fa")
 	)
 	(junction
+		(at 68.58 408.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5b0688a3-519e-4358-aea2-64f8cfd2aadb")
+	)
+	(junction
 		(at 246.38 166.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -28168,7 +28174,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 405.892 488.696 0)
 			(hide yes)
 			(show_name no)
@@ -29056,7 +29062,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 403.352 458.216 0)
 			(hide yes)
 			(show_name no)
@@ -29291,7 +29297,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 310.388 92.456 0)
 			(hide yes)
 			(show_name no)
@@ -29369,7 +29375,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 193.548 45.974 0)
 			(hide yes)
 			(show_name no)
@@ -30034,7 +30040,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 193.548 66.294 0)
 			(hide yes)
 			(show_name no)
@@ -31498,7 +31504,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 310.388 87.376 0)
 			(hide yes)
 			(show_name no)
@@ -31973,7 +31979,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 780.288 461.264 0)
 			(hide yes)
 			(show_name no)
@@ -33359,7 +33365,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 193.548 61.214 0)
 			(hide yes)
 			(show_name no)
@@ -34003,7 +34009,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 271.018 87.376 0)
 			(hide yes)
 			(show_name no)
@@ -34963,7 +34969,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 193.548 51.054 0)
 			(hide yes)
 			(show_name no)
@@ -35207,7 +35213,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 710.184 469.392 0)
 			(hide yes)
 			(show_name no)
@@ -36245,7 +36251,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 271.018 92.456 0)
 			(hide yes)
 			(show_name no)
@@ -37047,7 +37053,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 193.548 56.134 0)
 			(hide yes)
 			(show_name no)
@@ -37285,7 +37291,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 405.892 448.056 0)
 			(hide yes)
 			(show_name no)
@@ -38424,7 +38430,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 192.278 92.456 0)
 			(hide yes)
 			(show_name no)
@@ -38502,7 +38508,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 74.422 489.966 0)
 			(hide yes)
 			(show_name no)
@@ -38840,7 +38846,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 71.882 459.486 0)
 			(hide yes)
 			(show_name no)
@@ -39576,6 +39582,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 68.58 408.94 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "83b9c2a6-42d4-4c62-b136-8f447d184d62")
+		(property "Reference" "#FLG04"
+			(at 70.485 408.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 72.39 408.9399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 68.58 408.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 408.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 68.58 408.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6b896799-f202-4427-865c-58ebeafe998f")
+		)
+		(instances
+			(project "motherboard_KO_26"
+				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+6V")
 		(at 125.73 49.53 0)
 		(unit 1)
@@ -40182,7 +40267,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 230.378 87.376 0)
 			(hide yes)
 			(show_name no)
@@ -40341,7 +40426,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 74.422 449.326 0)
 			(hide yes)
 			(show_name no)
@@ -44408,7 +44493,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 780.288 433.324 0)
 			(hide yes)
 			(show_name no)
@@ -44642,7 +44727,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 720.344 478.282 0)
 			(hide yes)
 			(show_name no)
@@ -47797,7 +47882,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 193.548 71.374 0)
 			(hide yes)
 			(show_name no)
@@ -48267,7 +48352,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 69.596 406.908 0)
+			(at 71.12 410.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -49470,7 +49555,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 230.378 92.456 0)
 			(hide yes)
 			(show_name no)
@@ -50453,7 +50538,7 @@
 				)
 			)
 		)
-		(property "Footprint" "motherboard_KO_26:B2,54"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 192.278 87.376 0)
 			(hide yes)
 			(show_name no)
