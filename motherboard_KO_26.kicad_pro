@@ -69,7 +69,13 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -91,7 +97,7 @@
         "footprint_filters_mismatch": "ignore",
         "footprint_symbol_field_mismatch": "warning",
         "footprint_symbol_mismatch": "warning",
-        "footprint_type_mismatch": "ignore",
+        "footprint_type_mismatch": "error",
         "hole_clearance": "error",
         "hole_to_hole": "warning",
         "holes_co_located": "warning",
@@ -105,24 +111,24 @@
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
-        "missing_courtyard": "ignore",
+        "missing_courtyard": "error",
         "missing_footprint": "warning",
         "missing_tuning_profile": "warning",
-        "net_conflict": "warning",
+        "net_conflict": "error",
         "nonmirrored_text_on_back_layer": "warning",
         "npth_inside_courtyard": "ignore",
         "padstack": "warning",
         "pth_inside_courtyard": "ignore",
         "shorting_items": "error",
         "silk_edge_clearance": "warning",
-        "silk_over_copper": "warning",
-        "silk_overlap": "warning",
+        "silk_over_copper": "ignore",
+        "silk_overlap": "ignore",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
-        "text_height": "warning",
+        "text_height": "ignore",
         "text_on_edge_cuts": "error",
-        "text_thickness": "warning",
+        "text_thickness": "ignore",
         "through_hole_pad_without_hole": "error",
         "too_many_vias": "error",
         "track_angle": "error",
@@ -140,7 +146,7 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
+        "min_clearance": 0.15,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
@@ -203,7 +209,9 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -230,7 +238,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -505,7 +518,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.15,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -516,11 +529,22 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.25,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.15,
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 1.2,
+        "via_drill": 0.9
       }
     ],
     "meta": {
@@ -528,7 +552,32 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "+BATT"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+3.3V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+6V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "Net-(Q2-S)"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -678,7 +727,7 @@
         "uuid": "5aeb3241-66b6-4806-a87e-3bc33d082025"
       }
     ],
-    "used_designators": "UNK5V1,TD_L_RCV1,D1-5,U1-11,GND_1-4,TD_R_VCC/1,BT_RST1,BT_CMD1,TD_L_VCC/1,Q1-4,JP1-8,C1-47,TP1-28,TD_R_RCV1,#PWR1-135,RCVMIX1,TD_OUT_L_AMP1,J1-15,MVREG1,LEDOUT1,R1-60,LED1-4,H1-5,#FLG1-4,#GND12,#GND15,#GND94-95,#GND98-99,UNK3V1,PT_L1,IC1-11,P1-2,SW1,MOT_VCC1,TD_OUT_R_AMP1,PT_R1,JMP1,TD_OUT_R1,TD_OUT_AMP1,BT_STATE1,VIN1,APL1,R3V1,TD_OUT_L1",
+    "used_designators": "GND_1-4,U1-12,C1-47,LEDOUT1,R1-60,D1-5,TD_OUT_R1,TD_OUT_AMP1,IC1-11,TD_L_VCC/1,PHOTODIODE_L1,BT_CMD1,TD_R_VCC/1,BT_RST1,VCC/2_L1,+3.3V1,TO_RCVR_R1,BATT_MEASURE1,+BATT1,H1-6,TO_RCVR_L1,GND1-4,P1-2,SW1,PT_R1,JMP1,#FLG1-4,VIN1,BT_STATE1,TP1-28,#GND12,#GND15,#GND94-95,#GND98-99,UNK3V1,MOT_VCC1,TD_OUT_R_AMP1,APL1,R3V1,TD_OUT_L1,J1-15,MVREG1,TD_OUT_L_AMP1,RCVMIX1,PT_L1,#PWR1-135,TD_R_RCV1,+5V1,UNK5V1,TD_L_RCV1,VCC/2_R1,JP1-8,Q1-4,LED1-4,+6V1,PHOTODIODE_R1",
     "variants": []
   },
   "sheets": [
