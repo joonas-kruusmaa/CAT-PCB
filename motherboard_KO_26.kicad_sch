@@ -4937,7 +4937,7 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "IC"
+			(property "Reference" "U"
 				(at -7.62 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -27936,7 +27936,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "07fcfa2d-fabe-4dc0-987a-74ec8c30d3ce")
-		(property "Reference" "U4"
+		(property "Reference" "U5"
 			(at 208.28 425.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28016,7 +28016,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "U4")
+					(reference "U5")
 					(unit 2)
 				)
 			)
@@ -29002,7 +29002,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "139f187e-6b7c-4543-badd-6edfce216e91")
-		(property "Reference" "U8"
+		(property "Reference" "U10"
 			(at 437.642 425.958 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29084,7 +29084,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "U8")
+					(reference "U10")
 					(unit 3)
 				)
 			)
@@ -29419,7 +29419,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "18b351e5-2c4a-4f1e-b47a-343fa5394659")
-		(property "Reference" "U9"
+		(property "Reference" "U11"
 			(at 480.314 298.196 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29561,7 +29561,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "U9")
+					(reference "U11")
 					(unit 1)
 				)
 			)
@@ -29894,7 +29894,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1b67636f-8fd8-4c3d-a185-ea9ad2593cf6")
-		(property "Reference" "U8"
+		(property "Reference" "U10"
 			(at 421.64 409.702 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29974,7 +29974,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "U8")
+					(reference "U10")
 					(unit 1)
 				)
 			)
@@ -30388,7 +30388,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "219bc879-bd42-44f1-a501-c947ccc70f7a")
-		(property "Reference" "U12"
+		(property "Reference" "U14"
 			(at 735.076 440.436 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30468,7 +30468,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "U12")
+					(reference "U14")
 					(unit 1)
 				)
 			)
@@ -31832,7 +31832,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a2d3b66-be09-44aa-8af9-f104a868fb7c")
-		(property "Reference" "U10"
+		(property "Reference" "U12"
 			(at 534.416 426.974 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31912,7 +31912,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "U10")
+					(reference "U12")
 					(unit 2)
 				)
 			)
@@ -33613,7 +33613,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "50377f74-e86d-465b-b591-6f521d4e63c9")
-		(property "Reference" "IC1"
+		(property "Reference" "U1"
 			(at 45.72 504.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33680,7 +33680,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "IC1")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -35857,7 +35857,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e97be89-c7a3-4e9d-977b-ee2ff8a49a54")
-		(property "Reference" "U10"
+		(property "Reference" "U12"
 			(at 520.192 443.992 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35937,7 +35937,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "U10")
+					(reference "U12")
 					(unit 1)
 				)
 			)
@@ -36669,7 +36669,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7612bb16-92fe-4b5b-8412-b796a813f0bf")
-		(property "Reference" "U10"
+		(property "Reference" "U12"
 			(at 550.164 426.466 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36751,7 +36751,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "U10")
+					(reference "U12")
 					(unit 3)
 				)
 			)
@@ -37087,7 +37087,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7b776849-789a-4c5b-8d78-afb01eee8b34")
-		(property "Reference" "U4"
+		(property "Reference" "U5"
 			(at 184.15 430.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37167,7 +37167,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "U4")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -37855,7 +37855,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "85c1341f-8d5a-4469-85ad-ebd46f976a42")
-		(property "Reference" "U4"
+		(property "Reference" "U5"
 			(at 218.948 426.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37937,7 +37937,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "U4")
+					(reference "U5")
 					(unit 3)
 				)
 			)
@@ -39239,7 +39239,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "976dfa8c-feed-4bda-9fa0-1ec8f432e7e8")
-		(property "Reference" "IC2"
+		(property "Reference" "U8"
 			(at 374.65 502.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39306,7 +39306,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "IC2")
+					(reference "U8")
 					(unit 1)
 				)
 			)
@@ -39479,7 +39479,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "99731c5e-05f6-4692-9e60-7b0f672f49e1")
-		(property "Reference" "U2"
+		(property "Reference" "U3"
 			(at 100.838 153.924 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39634,7 +39634,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "U2")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -39891,7 +39891,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9cbdc769-ceb2-4441-8c90-89bf457637b2")
-		(property "Reference" "U1"
+		(property "Reference" "U2"
 			(at 112.522 424.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39971,7 +39971,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "U1")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -40870,7 +40870,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a60cb9ac-c436-4d32-b603-dda65762e668")
-		(property "Reference" "U3"
+		(property "Reference" "U4"
 			(at 129.54 281.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40935,7 +40935,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "U3")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -42245,7 +42245,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b2198001-555b-4979-901a-4b296d840344")
-		(property "Reference" "U8"
+		(property "Reference" "U10"
 			(at 483.87 425.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42325,7 +42325,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "U8")
+					(reference "U10")
 					(unit 2)
 				)
 			)
@@ -45437,7 +45437,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d0a3368d-1be9-4e2c-9d9c-59996fd54a46")
-		(property "Reference" "U11"
+		(property "Reference" "U13"
 			(at 617.22 488.696 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45517,7 +45517,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "U11")
+					(reference "U13")
 					(unit 1)
 				)
 			)
@@ -45613,7 +45613,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d14c8773-649c-4a4e-ac1c-e0ed3eddf826")
-		(property "Reference" "U7"
+		(property "Reference" "U9"
 			(at 422.91 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45711,7 +45711,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "U7")
+					(reference "U9")
 					(unit 1)
 				)
 			)
@@ -47599,7 +47599,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e3b59446-59ee-4c4a-a54e-7f1c9625172c")
-		(property "Reference" "U6"
+		(property "Reference" "U7"
 			(at 287.02 486.156 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47679,7 +47679,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "U6")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -48521,7 +48521,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f0ec9e9c-7f58-4799-86dc-209cd3b9573a")
-		(property "Reference" "U1"
+		(property "Reference" "U2"
 			(at 154.94 424.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48601,7 +48601,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "U1")
+					(reference "U2")
 					(unit 2)
 				)
 			)
@@ -49095,7 +49095,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f817481b-8075-49c4-a63c-cba12f978a75")
-		(property "Reference" "U5"
+		(property "Reference" "U6"
 			(at 231.14 287.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49166,7 +49166,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "U5")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -49743,7 +49743,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ff311074-fd9f-4d5b-8b28-1419c7ae0d3e")
-		(property "Reference" "U1"
+		(property "Reference" "U2"
 			(at 88.392 407.162 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49825,7 +49825,7 @@
 		(instances
 			(project "motherboard_KO_26"
 				(path "/5aeb3241-66b6-4806-a87e-3bc33d082025"
-					(reference "U1")
+					(reference "U2")
 					(unit 3)
 				)
 			)
