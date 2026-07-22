@@ -76,7 +76,12 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "missing_courtyard|123250000|136250000|00b888d6-b905-46e0-91e1-64f3dd390fe1|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -116,9 +121,9 @@
         "missing_tuning_profile": "warning",
         "net_conflict": "error",
         "nonmirrored_text_on_back_layer": "warning",
-        "npth_inside_courtyard": "ignore",
+        "npth_inside_courtyard": "error",
         "padstack": "warning",
-        "pth_inside_courtyard": "ignore",
+        "pth_inside_courtyard": "error",
         "shorting_items": "error",
         "silk_edge_clearance": "warning",
         "silk_over_copper": "ignore",
@@ -133,12 +138,12 @@
         "too_many_vias": "error",
         "track_angle": "error",
         "track_dangling": "warning",
-        "track_not_centered_on_via": "ignore",
+        "track_not_centered_on_via": "error",
         "track_on_post_machined_layer": "error",
         "track_segment_length": "error",
         "track_width": "error",
         "tracks_crossing": "error",
-        "tuning_profile_track_geometries": "ignore",
+        "tuning_profile_track_geometries": "error",
         "unconnected_items": "error",
         "unresolved_variable": "error",
         "via_dangling": "warning",
@@ -727,7 +732,7 @@
         "uuid": "5aeb3241-66b6-4806-a87e-3bc33d082025"
       }
     ],
-    "used_designators": "#PWR1-135,PT_L1,D1-5,U1-14,GND_1-4,C1-47,TD_L_RCV1,VCC/2_R1,UNK5V1,+5V1,BT_CMD1,TD_L_VCC/1,TD_R_VCC/1,BT_RST1,PHOTODIODE_L1,VCC/2_L1,+3.3V1,H1-6,BATT_MEASURE1,+BATT1,BT_STATE1,VIN1,#FLG1-4,TD_OUT_L1,TD_OUT_AMP1,TD_OUT_R1,R3V1,APL1,JMP1,TO_RCVR_L1,PT_R1,TP1-28,LEDOUT1,R1-60,TD_OUT_R_AMP1,MOT_VCC1,#GND12,#GND15,#GND94-95,#GND98-99,UNK3V1,SW1,P1-2,IC1-11,MVREG1,J1-15,RCVMIX1,TD_OUT_L_AMP1,PHOTODIODE_R1,+6V1,LED1-4,JP1-8,Q1-4,GND1-4,TD_R_RCV1,TO_RCVR_R1",
+    "used_designators": "JMP1,APL1,R3V1,TD_OUT_R1,TD_OUT_AMP1,TD_OUT_L1,#FLG1-4,VIN1,BT_STATE1,BATT_MEASURE1,H1-6,+BATT1,+3.3V1,VCC/2_L1,PHOTODIODE_L1,BT_RST1,TD_L_VCC/1,TD_R_VCC/1,BT_CMD1,#PWR1-135,PT_L1,GND_1-4,U1-14,C1-47,IC1-11,MVREG1,J1-15,TD_OUT_L_AMP1,RCVMIX1,R1-60,LEDOUT1,D1-5,PHOTODIODE_R1,+6V1,LED1-4,GND1-4,TD_R_RCV1,JP1-8,Q1-4,TO_RCVR_R1,SW1,P1-2,UNK3V1,#GND12,#GND15,#GND94-95,#GND98-99,TP1-28,MOT_VCC1,TD_OUT_R_AMP1,PT_R1,TO_RCVR_L1,+5V1,TD_L_RCV1,VCC/2_R1,UNK5V1",
     "variants": []
   },
   "sheets": [
