@@ -78,7 +78,11 @@
       ],
       "drc_exclusions": [
         [
-          "missing_courtyard|123250000|136250000|00b888d6-b905-46e0-91e1-64f3dd390fe1|00000000-0000-0000-0000-000000000000",
+          "missing_courtyard|121250000|136250000|00b888d6-b905-46e0-91e1-64f3dd390fe1|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "starved_thermal|87500000|75000000|f8c037a5-d801-4f46-bd42-80339ec805ee|3b38d3ee-93d6-41d1-969e-499b09533eda|F.Cu",
           ""
         ]
       ],
@@ -494,7 +498,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
@@ -545,7 +549,7 @@
         "name": "Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgb(92, 205, 255)",
         "track_width": 0.5,
         "tuning_profile": "",
         "via_diameter": 1.2,
@@ -589,7 +593,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../CAT/CAT-PCB/gerbers/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -732,7 +736,7 @@
         "uuid": "5aeb3241-66b6-4806-a87e-3bc33d082025"
       }
     ],
-    "used_designators": "JMP1,APL1,R3V1,TD_OUT_R1,TD_OUT_AMP1,TD_OUT_L1,#FLG1-4,VIN1,BT_STATE1,BATT_MEASURE1,H1-6,+BATT1,+3.3V1,VCC/2_L1,PHOTODIODE_L1,BT_RST1,TD_L_VCC/1,TD_R_VCC/1,BT_CMD1,#PWR1-135,PT_L1,GND_1-4,U1-14,C1-47,IC1-11,MVREG1,J1-15,TD_OUT_L_AMP1,RCVMIX1,R1-60,LEDOUT1,D1-5,PHOTODIODE_R1,+6V1,LED1-4,GND1-4,TD_R_RCV1,JP1-8,Q1-4,TO_RCVR_R1,SW1,P1-2,UNK3V1,#GND12,#GND15,#GND94-95,#GND98-99,TP1-28,MOT_VCC1,TD_OUT_R_AMP1,PT_R1,TO_RCVR_L1,+5V1,TD_L_RCV1,VCC/2_R1,UNK5V1",
+    "used_designators": "#PWR1-135,UNK5V1,VCC/2_R1,TD_L_RCV1,TD_R_RCV1,H1-6,BATT_MEASURE1,+BATT1,SW1,P1-2,BT_RST1,PHOTODIODE_L1,TD_R_VCC/1,TD_L_VCC/1,BT_CMD1,+3.3V1,IC1-11,GND_1-4,U1-14,C1-47,D1-5,LEDOUT1,R1-60,TO_RCVR_L1,RCVMIX1,TD_OUT_L_AMP1,PT_L1,#FLG1-4,PHOTODIODE_R1,VIN1,BT_STATE1,UNK3V1,#GND12,#GND15,#GND94-95,#GND98-99,TP1-28,LED1-4,Q1-4,JP1-8,TO_RCVR_R1,GND1-4,TD_OUT_L1,MOT_VCC1,TD_OUT_R_AMP1,VCC/2_L1,TD_OUT_R1,TD_OUT_AMP1,+5V1,+6V1,JMP1,PT_R1,R3V1,APL1,J1-15,MVREG1",
     "variants": []
   },
   "sheets": [
